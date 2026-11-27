@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>La Lantana | Jardín de Joyas</title>
+
+<style>
+:root {
+    --fondo: #faf6f1;
+    --crema: #f1e5dc;
+    --rosa: #d9b8b8;
+    --rosa-oscuro: #b98589;
+    --dorado: #b89a69;
+    --texto: #574840;
+    --blanco: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.8;
+}
+
+header {
+    text-align: center;
+    padding: 25px 20px;
+}
+
+header a {
+    color: var(--dorado);
+    text-decoration: none;
+}
+
+.portada {
+    min-height: 440px;
+    background:
+        linear-gradient(rgba(55, 30, 30, .12), rgba(55, 30, 30, .28)),
+        url("https://images.unsplash.com/photo-1597848212624-e6e2d8e6e5f3?auto=format&fit=crop&w=1800&q=85");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.portada-texto {
+    background: rgba(250,246,241,.92);
+    text-align: center;
+    padding: 35px;
+    max-width: 650px;
+}
+
+.portada h1 {
+    color: var(--rosa-oscuro);
+    font-size: 3rem;
+    font-weight: normal;
+}
+
+.portada p {
+    color: var(--dorado);
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+main {
+    max-width: 950px;
+    margin: auto;
+    padding: 55px 22px;
+}
+
+h2 {
+    color: var(--rosa-oscuro);
+    font-size: 1.9rem;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+.intro {
+    text-align: center;
+    font-size: 1.13rem;
+}
+
+.dato {
+    background: var(--crema);
+    padding: 28px;
+    margin: 25px 0;
+    border-left: 3px solid var(--dorado);
+}
+
+.dato strong {
+    color: var(--rosa-oscuro);
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.significado {
+    background: #f3e8e4;
+    padding: 30px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.significado p {
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+.joya {
+    background: var(--blanco);
+    border: 1px solid #eadbd2;
+    padding: 30px;
+    text-align: center;
+}
+
+.joya h2 {
+    margin-bottom: 10px;
+}
+
+.decoracion {
+    color: var(--dorado);
+    text-align: center;
+    font-size: 1.6rem;
+    margin: 20px;
+}
+
+.volver {
+    text-align: center;
+    margin: 45px 0 15px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 1px solid var(--dorado);
+    color: var(--texto);
+    text-decoration: none;
+}
+
+.boton:hover {
+    background: var(--rosa);
+    color: white;
+}
+
+footer {
+    background: #e9dcd3;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer a {
+    color: var(--rosa-oscuro);
+    text-decoration: none;
+}
+
+@media(max-width:600px) {
+    .portada {
+        min-height: 350px;
+    }
+
+    .portada h1 {
+        font-size: 2.3rem;
+    }
+
+    .portada-texto {
+        padding: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="../index.html">Joana's Art</a>
+    <span> · </span>
+    <a href="../jardin.html">Jardín de Joyas</a>
+</header>
+
+<div class="portada">
+    <div class="portada-texto">
+        <h1>La Lantana</h1>
+        <p>Un pequeño universo de color</p>
+        <div class="decoracion">❀ ✧ ❀</div>
+        <p>La belleza cambiante de la naturaleza</p>
+    </div>
+</div>
+
+<main>
+
+    <section class="intro">
+        <p>
+            La lantana es una planta ornamental que
+            destaca por sus llamativos ramilletes de
+            pequeñas flores. Sus colores pueden combinar
+            amarillos, naranjas, rosas, rojos y violetas,
+            creando auténticos mosaicos naturales.
+        </p>
+    </section>
+
+    <section>
+        <h2>Su identidad botánica</h2>
+
+        <p>
+            La lantana pertenece al género <em>Lantana</em>,
+            dentro de la familia de las verbenáceas.
+            Una de las especies más conocidas es
+            <em>Lantana camara</em>, muy utilizada
+            en jardinería por su abundante floración.
+        </p>
+
+        <div class="dato">
+            <p><strong>Nombre científico:</strong> Lantana camara (especie ornamental muy conocida).</p>
+            <p><strong>Familia:</strong> Verbenaceae.</p>
+            <p><strong>Origen:</strong> regiones tropicales de América.</p>
+            <p><strong>Tipo de planta:</strong> arbusto perenne en climas cálidos.</p>
+            <p><strong>Floración:</strong> prolongada, especialmente en primavera y verano.</p>
+            <p><strong>Colores:</strong> amarillo, naranja, rosa, rojo, blanco y violeta.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Curiosidades que quizá no conocías</h2>
+
+        <ul>
+            <li>
+                Sus flores se agrupan en pequeñas inflorescencias
+                redondeadas que parecen ramos en miniatura.
+            </li>
+            <li>
+                En algunas variedades, las flores cambian
+                de tonalidad a medida que maduran.
+            </li>
+            <li>
+                Sus flores atraen mariposas y otros polinizadores.
+            </li>
+            <li>
+                Sus frutos son pequeñas bayas que cambian
+                de color al madurar.
+            </li>
+            <li>
+                En determinadas regiones puede comportarse
+                como especie invasora, por lo que conviene
+                controlar su expansión.
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Una flor llena de personalidad</h2>
+
+        <p>
+            La lantana ofrece una combinación de colores
+            que recuerda a una pequeña paleta de pintura.
+            Cada conjunto floral parece una composición
+            creada expresamente por la naturaleza.
+        </p>
+
+        <p>
+            Su resistencia y su larga floración la han
+            convertido en una presencia habitual en
+            jardines de climas cálidos.
+        </p>
+    </section>
+
+    <section class="significado">
+        <h2>Su simbolismo</h2>
+
+        <p>
+            No existe un significado universal único
+            para la lantana. En nuestro jardín podemos
+            asociarla a la alegría, la vitalidad,
+            la transformación y la diversidad.
+        </p>
+
+        <div class="decoracion">❀</div>
+
+        <p>
+            Una flor que nos recuerda que la belleza
+            también está en los cambios y en la variedad.
+        </p>
+    </section>
+
+    <section>
+        <h2>La lantana y el mundo de las joyas</h2>
+
+        <div class="joya">
+            <h2>Un mosaico de inspiración</h2>
+
+            <p>
+                Sus pequeñas flores agrupadas y sus
+                sorprendentes combinaciones cromáticas
+                ofrecen una inspiración especial para
+                crear piezas llenas de color y movimiento.
+            </p>
+
+            <div class="decoracion">✧ ❀ ✧</div>
+
+            <p>
+                Aquí descubriremos la creación de Joana's Art
+                inspirada en la lantana.
+            </p>
+
+            <p>
+                <em>
+                    La fotografía de la joya y su historia
+                    se incorporarán a esta ficha.
+                </em>
+            </p>
+        </div>
+    </section>
+
+    <div class="volver">
+        <a class="boton" href="../jardin.html">
+            Volver al Jardín de Joyas
+        </a>
+    </div>
+
+</main>
+
+<footer>
+    <p>Joana's Art · Jardín de Joyas</p>
+    <p>Un universo de flores, arte y creatividad.</p>
+    <p><a href="../index.html">Volver a la página principal</a></p>
+</footer>
+
+</body>
+</html>
