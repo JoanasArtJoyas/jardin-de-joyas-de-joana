@@ -4,194 +4,281 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Buganvilla | Joana's Art</title>
+
+<title>Buganvilla | Jardín de Joyas — Joana's Art</title>
+
 <style>
 :root {
-  --crema: #faf6f1;
-  --rosa: #d9b8b8;
-  --rosa-oscuro: #b98589;
-  --dorado: #b89a69;
-  --texto: #554746;
+    --fondo: #faf6f1;
+    --crema: #f1e5dc;
+    --rosa: #d9b8b8;
+    --rosa-oscuro: #a8797b;
+    --dorado: #b69a68;
+    --texto: #514542;
+    --blanco: #fffdfb;
 }
-* { box-sizing: border-box; }
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-  margin: 0;
-  background: var(--crema);
-  color: var(--texto);
-  font-family: Georgia, serif;
-  line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.7;
 }
+
 header {
-  text-align: center;
-  padding: 35px 20px 20px;
+    text-align: center;
+    padding: 38px 20px 28px;
+    background: var(--crema);
+    border-bottom: 1px solid #dfc9bd;
 }
-.logo {
-  color: var(--rosa-oscuro);
-  font-size: 30px;
-  font-style: italic;
+
+.marca {
+    color: var(--dorado);
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
 }
-header p {
-  color: var(--dorado);
-  letter-spacing: 3px;
-  font-size: 11px;
-  text-transform: uppercase;
+
+header h1 {
+    margin: 12px 0 5px;
+    color: var(--rosa-oscuro);
+    font-size: clamp(30px, 6vw, 43px);
+    font-weight: normal;
 }
+
+.subtitulo {
+    margin: 0;
+    font-style: italic;
+    color: #806d67;
+}
+
 main {
-  max-width: 900px;
-  margin: auto;
-  padding: 15px 22px 50px;
+    width: min(900px, 92%);
+    margin: 35px auto;
 }
-.hero {
-  text-align: center;
+
+.foto {
+    width: 100%;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #f1e5dc, #e8d4d0);
+    border: 1px solid #dfc9bd;
+    border-radius: 18px;
+    color: #806d67;
+    font-style: italic;
+    font-size: 18px;
 }
-.hero img {
-  width: 100%;
-  max-height: 440px;
-  object-fit: cover;
-  border-radius: 5px;
+
+.introduccion {
+    text-align: center;
+    margin: 32px auto;
+    max-width: 720px;
+    font-size: 17px;
 }
-h1 {
-  font-size: 42px;
-  font-weight: normal;
-  color: var(--rosa-oscuro);
-  margin: 20px 0 0;
-}
-.subtitle {
-  color: var(--dorado);
-  font-style: italic;
-}
-section {
-  background: white;
-  padding: 25px;
-  margin-top: 24px;
-  border: 1px solid #eee3dc;
-  border-radius: 5px;
-}
+
 h2 {
-  color: var(--rosa-oscuro);
-  font-weight: normal;
-  font-size: 23px;
-  margin-top: 0;
+    color: var(--rosa-oscuro);
+    font-weight: normal;
+    font-size: 25px;
+    margin-top: 30px;
 }
-.botanical {
-  font-style: italic;
-  color: #947a75;
+
+.ficha {
+    background: var(--blanco);
+    padding: 24px;
+    margin: 20px 0;
+    border-radius: 15px;
+    border: 1px solid #eadbd2;
+    box-shadow: 0 4px 14px rgba(100, 70, 60, 0.05);
 }
-.jewel {
-  text-align: center;
-  border: 1px dashed var(--rosa);
-  padding: 25px;
-  background: #fdf9f7;
+
+.dato {
+    margin: 10px 0;
 }
-.jewel p { margin-bottom: 0; }
+
+.dato strong {
+    color: var(--dorado);
+}
+
 .qr {
-  text-align: center;
-  margin: 35px auto;
+    text-align: center;
+    background: var(--crema);
+    border-radius: 15px;
+    padding: 25px;
+    margin: 35px 0;
 }
-.qr img {
-  width: 150px;
-  height: 150px;
+
+#qrcode {
+    display: inline-block;
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 12px auto;
 }
-a {
-  color: var(--rosa-oscuro);
+
+.volver {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: var(--rosa-oscuro);
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: background 0.3s;
 }
-.back {
-  display: inline-block;
-  text-decoration: none;
-  border: 1px solid var(--dorado);
-  padding: 9px 22px;
-  margin-top: 20px;
+
+.volver:hover {
+    background: #896365;
 }
+
 footer {
-  text-align: center;
-  padding: 25px;
-  color: #9c8580;
-  font-size: 13px;
+    text-align: center;
+    padding: 25px 15px;
+    background: var(--crema);
+    color: #806d67;
+    font-size: 14px;
+    margin-top: 45px;
 }
-@media(max-width:600px) {
-  h1 { font-size: 34px; }
-  section { padding: 20px; }
+
+@media (max-width: 600px) {
+    main {
+        width: 90%;
+    }
+
+    .foto {
+        min-height: 230px;
+    }
+
+    .ficha {
+        padding: 18px;
+    }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">Joana's Art</div>
-  <p>Jardín de Joyas</p>
+    <div class="marca">Joana's Art</div>
+    <h1>Buganvilla</h1>
+    <p class="subtitulo">Un estallido de color bajo el sol mediterráneo</p>
 </header>
 
 <main>
-  <div class="hero">
-    <img
-      src="https://www.picturethisai.com/wiki-image/1080/153762728341667874.jpeg"
-      alt="Detalle de una buganvilla rosa en floración">
-    <h1>Buganvilla</h1>
-    <div class="subtitle">La belleza que abraza los muros</div>
-  </div>
 
-  <section>
-    <h2>Su identidad botánica</h2>
-    <p><strong>Nombre científico:</strong>
-      <span class="botanical">Bougainvillea</span> spp.</p>
-    <p><strong>Familia:</strong> Nyctaginaceae.</p>
-    <p><strong>Origen:</strong> regiones tropicales y subtropicales de América del Sur.</p>
-    <p>La buganvilla es una planta trepadora de ramas leñosas, conocida por su espectacular colorido. Puede cubrir paredes, pérgolas y jardines con una auténtica cascada de color.</p>
-  </section>
+    <div class="foto">
+        Espacio reservado para la fotografía de la buganvilla
+    </div>
 
-  <section>
-    <h2>Un secreto de la naturaleza</h2>
-    <p>Lo que parece ser una flor de grandes pétalos de colores son, en realidad, brácteas: hojas modificadas que rodean sus pequeñas flores verdaderas.</p>
-    <p>Sus flores son diminutas y suelen presentar tonos blanquecinos o amarillentos. Las brácteas pueden ser rosas, fucsias, moradas, rojas, anaranjadas o blancas.</p>
-  </section>
+    <section class="introduccion">
+        <p>
+            La buganvilla es una planta trepadora de extraordinaria belleza,
+            conocida por sus llamativas brácteas de colores intensos.
+            Su presencia transforma muros, pérgolas y jardines en auténticos
+            rincones llenos de vida.
+        </p>
+    </section>
 
-  <section>
-    <h2>Cuidados y floración</h2>
-    <p>☀️ <strong>Luz:</strong> necesita abundante luz solar para florecer con intensidad.</p>
-    <p>💧 <strong>Riego:</strong> moderado, evitando el encharcamiento.</p>
-    <p>🌿 <strong>Suelo:</strong> prefiere terrenos bien drenados.</p>
-    <p>🌸 <strong>Floración:</strong> puede prolongarse durante buena parte del año en climas cálidos y soleados.</p>
-  </section>
+    <section class="ficha">
+        <h2>Su identidad botánica</h2>
 
-  <section>
-    <h2>Curiosidades</h2>
-    <p>Su nombre recuerda al explorador francés Louis Antoine de Bougainville, cuya expedición contribuyó a darla a conocer en Europa.</p>
-    <p>Sus ramas pueden presentar espinas y su extraordinaria capacidad para trepar la convierte en una de las plantas ornamentales más reconocibles de los jardines mediterráneos.</p>
-  </section>
+        <p class="dato"><strong>Nombre común:</strong> Buganvilla</p>
+        <p class="dato"><strong>Nombre científico:</strong> Bougainvillea</p>
+        <p class="dato"><strong>Familia:</strong> Nyctaginaceae</p>
+        <p class="dato"><strong>Origen:</strong> América del Sur, especialmente Brasil y regiones próximas.</p>
+        <p class="dato"><strong>Tipo de planta:</strong> Arbusto trepador, generalmente espinoso.</p>
+        <p class="dato"><strong>Floración:</strong> Principalmente desde primavera hasta otoño en climas cálidos.</p>
+    </section>
 
-  <section>
-    <h2>Su simbolismo</h2>
-    <p>En el lenguaje popular de las flores, la buganvilla se relaciona con la pasión, la alegría, la vitalidad y la belleza exuberante.</p>
-    <p>Una planta que transforma cualquier rincón en un lugar lleno de vida.</p>
-  </section>
+    <section class="ficha">
+        <h2>Una explosión de color</h2>
 
-  <section class="jewel">
-    <h2>La buganvilla convertida en joya</h2>
-    <p>Una inspiración natural para las creaciones de Joana's Art.</p>
-    <p><em>Espacio reservado para la fotografía de la joya.</em></p>
-  </section>
+        <p>
+            Sus colores más conocidos son el fucsia, magenta, violeta,
+            rojo, naranja, blanco y tonos rosados.
+        </p>
 
-  <div class="qr">
-    <h2>Descubre esta flor</h2>
-    <p>Escanea su código QR para volver directamente a esta ficha.</p>
-    <img id="qr-flor" alt="Código QR de la ficha de Buganvilla">
-  </div>
+        <p>
+            Lo que parece ser su flor son en realidad brácteas, unas hojas
+            modificadas y coloreadas que rodean sus pequeñas flores
+            verdaderas, de tonalidad clara.
+        </p>
 
-  <div style="text-align:center">
-    <a class="back" href="../jardin.html">Volver al Jardín de Joyas</a>
-  </div>
+        <p>
+            Es una planta muy apreciada por su capacidad para cubrir
+            superficies y crear composiciones ornamentales espectaculares.
+        </p>
+    </section>
+
+    <section class="ficha">
+        <h2>Cuidados y cultivo</h2>
+
+        <p class="dato"><strong>Luz:</strong> Necesita abundante sol para florecer con intensidad.</p>
+        <p class="dato"><strong>Riego:</strong> Moderado. Conviene evitar el exceso de agua.</p>
+        <p class="dato"><strong>Suelo:</strong> Prefiere terrenos ligeros y bien drenados.</p>
+        <p class="dato"><strong>Poda:</strong> Se puede podar para controlar su crecimiento y favorecer su forma.</p>
+        <p class="dato"><strong>Resistencia:</strong> Tolera bien el calor y la sequía una vez establecida, pero es sensible a las heladas intensas.</p>
+    </section>
+
+    <section class="ficha">
+        <h2>La buganvilla en el Jardín de Joyas</h2>
+
+        <p>
+            Sus brácteas parecen pequeñas pinceladas de color que decoran
+            la naturaleza. Es símbolo de vitalidad, alegría y belleza
+            mediterránea.
+        </p>
+
+        <p>
+            Una planta generosa que convierte cualquier rincón en un
+            espectáculo de luz y color.
+        </p>
+    </section>
+
+    <section class="qr">
+        <h2>Descubre esta flor</h2>
+        <p>Escanea el código QR para volver a visitar esta ficha botánica.</p>
+        <div id="qrcode"></div>
+        <p><small>Jardín de Joyas — Joana's Art</small></p>
+    </section>
+
+    <div style="text-align:center; margin:35px 0;">
+        <a class="volver" href="../jard%C3%ADn.html">Volver al Jardín de Joyas</a>
+    </div>
+
 </main>
 
 <footer>
-  Joana's Art · Jardín de Joyas
-  <br>La naturaleza convertida en arte.
+    <p>Joana's Art · Jardín de Joyas</p>
+    <p>Un universo donde la naturaleza inspira el arte.</p>
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
 <script>
-const direccion = window.location.href;
-document.getElementById("qr-flor").src =
-  "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data="
-  + encodeURIComponent(direccion);
+const qr = document.getElementById("qrcode");
+
+if (window.QRCode && qr) {
+    new QRCode(qr, {
+        text: window.location.href,
+        width: 128,
+        height: 128,
+        colorDark: "#514542",
+        colorLight: "#ffffff",
+        correctLevel: QRCode.CorrectLevel.H
+    });
+} else if (qr) {
+    qr.textContent = "Abre esta página para consultar su enlace.";
+}
 </script>
 
 </body>
