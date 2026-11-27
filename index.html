@@ -1,215 +1,520 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Joana's Art: creaciones artesanales inspiradas en la belleza de las flores y la naturaleza.">
-  <title>Joana's Art | Jardín de Joyas</title>
-  <style>
-    :root {
-      --green: #53634e;
-      --deep-green: #344333;
-      --sage: #e8ecdf;
-      --cream: #fbf8f1;
-      --gold: #a78a57;
-      --ink: #45483f;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--cream);
-      color: var(--ink);
-      font-family: Georgia, "Times New Roman", serif;
-    }
-    header {
-      background: linear-gradient(180deg, #edf0e7 0%, #f8f6ee 100%);
-      text-align: center;
-      padding: 36px 20px 46px;
-    }
-    .brand-logo {
-      display: block;
-      width: min(230px, 62vw);
-      max-height: 180px;
-      object-fit: contain;
-      margin: 0 auto 12px;
-    }
-    h1 {
-      font-size: clamp(2rem, 6vw, 3.3rem);
-      font-weight: 400;
-      letter-spacing: .04em;
-      color: var(--deep-green);
-      margin: 8px 0;
-    }
-    .tagline {
-      font-size: 1.08rem;
-      font-style: italic;
-      color: #6b765f;
-      margin: 10px 0 0;
-    }
-    nav {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 8px 28px;
-      padding: 17px 16px;
-      background: var(--green);
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      font-size: .98rem;
-    }
-    nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
-    section {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 68px 24px;
-      text-align: center;
-    }
-    .eyebrow {
-      font-size: .78rem;
-      letter-spacing: .2em;
-      text-transform: uppercase;
-      color: var(--gold);
-    }
-    h2 {
-      font-size: clamp(1.65rem, 4vw, 2.25rem);
-      font-weight: 400;
-      color: var(--green);
-      margin: 12px 0 22px;
-    }
-    .intro {
-      max-width: 720px;
-      margin: 0 auto;
-      font-size: 1.12rem;
-      line-height: 1.9;
-    }
-    .soft-section {
-      background: #f0f1e9;
-      border-top: 1px solid #e1e2d7;
-      border-bottom: 1px solid #e1e2d7;
-    }
-    .soft-section section { max-width: 760px; }
-    .soft-section p:last-child {
-      font-size: 1.12rem;
-      line-height: 1.85;
-    }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-      margin-top: 34px;
-      text-align: left;
-    }
-    .card {
-      background: #fffefa;
-      border: 1px solid #e4dfd1;
-      border-radius: 4px;
-      padding: 25px 22px;
-    }
-    .card h3 {
-      font-weight: 400;
-      color: var(--gold);
-      font-size: 1.35rem;
-      margin: 0 0 12px;
-    }
-    .card p { line-height: 1.7; margin: 0; }
-    .botanical { background: #f1f2eb; }
-    footer {
-      background: var(--deep-green);
-      color: #f8f6ef;
-      text-align: center;
-      padding: 30px 20px;
-      line-height: 1.7;
-    }
-    footer p { margin: 4px; }
-    @media (max-width: 520px) {
-      header { padding-top: 28px; }
-      section { padding: 52px 20px; }
-      nav { gap: 12px 18px; }
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <img
-      class="brand-logo"
-      src="file_000000009b9481f4a074322abdd2a834.png"
-      alt="Logotipo de Joana's Art"
-    >
-    <h1>Joana's Art</h1>
-    <p class="tagline">Jardín de Joyas · La naturaleza convertida en arte</p>
-  </header>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <nav aria-label="Navegación principal">
+<title>Joana's Art | Jardín de Joyas</title>
+
+<style>
+:root {
+    --fondo: #faf6f1;
+    --crema: #f3e8df;
+    --rosa: #d9b8b8;
+    --rosa-oscuro: #b98589;
+    --dorado: #b89a69;
+    --texto: #574840;
+    --blanco: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    padding: 35px 20px 20px;
+}
+
+.logo {
+    max-width: 180px;
+    width: 70%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    font-weight: normal;
+    color: var(--rosa-oscuro);
+    letter-spacing: 3px;
+}
+
+header p {
+    font-style: italic;
+    letter-spacing: 2px;
+    color: var(--dorado);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 18px;
+    border-top: 1px solid #e8d9cf;
+    border-bottom: 1px solid #e8d9cf;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--texto);
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    color: var(--rosa-oscuro);
+}
+
+.hero {
+    min-height: 520px;
+    background:
+        linear-gradient(
+            rgba(80, 55, 45, 0.15),
+            rgba(80, 55, 45, 0.30)
+        ),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero-text {
+    background: rgba(250, 246, 241, 0.90);
+    padding: 40px;
+    max-width: 650px;
+    border-radius: 4px;
+}
+
+.hero h2 {
+    font-size: 2.4rem;
+    font-weight: normal;
+    color: var(--rosa-oscuro);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+}
+
+section {
+    padding: 70px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 2.2rem;
+    font-weight: normal;
+    color: var(--rosa-oscuro);
+}
+
+.section-title p {
+    font-style: italic;
+    color: var(--dorado);
+}
+
+.intro {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+    font-size: 1.15rem;
+}
+
+.decoracion {
+    color: var(--dorado);
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 25px 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: var(--blanco);
+    padding: 25px;
+    text-align: center;
+    border: 1px solid #eadbd2;
+    border-radius: 5px;
+}
+
+.card h3 {
+    color: var(--rosa-oscuro);
+    font-size: 1.4rem;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 0.98rem;
+}
+
+.card .flor {
+    font-size: 2.4rem;
+    margin-bottom: 15px;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: 1px solid var(--dorado);
+    text-decoration: none;
+    color: var(--texto);
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: var(--rosa);
+    color: white;
+}
+
+.creaciones {
+    background: var(--crema);
+    max-width: none;
+}
+
+.creaciones-contenido {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.novedades {
+    background: #f5ece6;
+    padding: 45px 25px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.novedades h3 {
+    font-size: 1.6rem;
+    color: var(--rosa-oscuro);
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #e9dcd3;
+    text-align: center;
+    padding: 35px 20px;
+    font-size: 0.9rem;
+}
+
+footer .firma {
+    color: var(--rosa-oscuro);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2.1rem;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero-text {
+        padding: 25px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    section {
+        padding: 50px 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <img
+        src="file_000000009b9481f4a074322abdd2a834.png"
+        alt="Logotipo de Joana's Art"
+        class="logo"
+    >
+
+    <h1>Joana's Art</h1>
+
+    <p>Jardín de Joyas</p>
+
+</header>
+
+<nav>
     <a href="#universo">Mi universo</a>
     <a href="#jardin">Jardín de Joyas</a>
     <a href="#creaciones">Mis creaciones</a>
     <a href="#novedades">Novedades</a>
-  </nav>
+</nav>
 
-  <main>
-    <section id="universo">
-      <p class="eyebrow">Un mundo hecho a mano</p>
-      <h2>Pequeñas piezas, grandes historias</h2>
-      <p class="intro">
-        Te doy la bienvenida a mi pequeño universo creativo, donde la belleza
-        de las flores, sus formas y sus colores se convierten en inspiración.
-        Cada creación nace del cuidado por los detalles y del deseo de conservar
-        un instante de naturaleza.
-      </p>
-    </section>
+<div class="hero">
 
-    <div class="soft-section">
-      <section id="jardin">
-        <p class="eyebrow">Un paseo por la naturaleza</p>
-        <h2>Jardín de Joyas</h2>
+    <div class="hero-text">
+
+        <h2>La belleza de la naturaleza convertida en joya</h2>
+
         <p>
-          Cada flor guarda una historia. En este jardín botánico digital iremos
-          descubriendo sus nombres, curiosidades, simbolismo y la inspiración
-          que aporta a cada pieza.
+            Un universo donde las flores, la imaginación
+            y la creatividad se unen para dar vida a
+            pequeñas piezas únicas.
         </p>
-      </section>
+
     </div>
 
-    <section id="creaciones">
-      <p class="eyebrow">Arte y naturaleza</p>
-      <h2>Mis creaciones</h2>
-      <p class="intro">
-        Joyas artesanales inspiradas en el mundo vegetal, elaboradas con
-        dedicación y sensibilidad. Un espacio para contemplar las piezas y
-        conocer la inspiración que hay detrás de ellas.
-      </p>
-      <div class="cards">
-        <article class="card">
-          <h3>Inspiración floral</h3>
-          <p>Flores y pequeños detalles de la naturaleza como punto de partida de cada diseño.</p>
-        </article>
-        <article class="card">
-          <h3>Hecho con mimo</h3>
-          <p>Creaciones trabajadas artesanalmente, cuidando las formas, los tonos y los acabados.</p>
-        </article>
-        <article class="card">
-          <h3>Historias botánicas</h3>
-          <p>Un recorrido para conocer mejor las plantas que dan vida e inspiración a este jardín.</p>
-        </article>
-      </div>
-    </section>
+</div>
 
-    <section id="novedades" class="botanical">
-      <p class="eyebrow">Lo que va floreciendo</p>
-      <h2>Novedades</h2>
-      <p class="intro">
-        Este tablón recogerá nuevas creaciones, participaciones en eventos y
-        noticias del Jardín de Joyas. Muy pronto, nuevas historias para descubrir.
-      </p>
-    </section>
-  </main>
+<section id="universo">
 
-  <footer>
-    <p>Joana's Art · Jardín de Joyas</p>
-    <p>Hecho a mano, inspirado en la naturaleza.</p>
-  </footer>
+    <div class="section-title">
+
+        <h2>Mi universo creativo</h2>
+
+        <p>Un mundo hecho con delicadeza, inspiración y amor</p>
+
+    </div>
+
+    <div class="intro">
+
+        <p>
+            Bienvenidos a mi pequeño universo artístico.
+            Aquí la naturaleza es mi inspiración y cada
+            creación nace de la fascinación por las flores,
+            sus formas, sus colores y su belleza.
+        </p>
+
+        <div class="decoracion">❀ ✧ ❀</div>
+
+        <p>
+            Joana's Art es un espacio para descubrir,
+            contemplar y compartir un mundo de joyas
+            inspiradas en la naturaleza.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="jardin">
+
+    <div class="section-title">
+
+        <h2>Jardín de Joyas</h2>
+
+        <p>Un jardín donde cada flor guarda una historia</p>
+
+    </div>
+
+    <div class="intro">
+
+        <p>
+            Cada flor es un pequeño universo.
+            En este jardín digital descubriremos sus
+            secretos botánicos, curiosidades, leyendas,
+            simbolismos y la joya que ha inspirado.
+        </p>
+
+        <div class="decoracion">✿ ❀ ✿</div>
+
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+
+            <div class="flor">🌹</div>
+
+            <h3>Rosas</h3>
+
+            <p>
+                Símbolo de amor, belleza y pasión.
+                Descubre los secretos de una de las flores
+                más admiradas del mundo.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <div class="flor">🌸</div>
+
+            <h3>Cerezos</h3>
+
+            <p>
+                La delicadeza de la primavera,
+                la belleza de lo efímero y el comienzo
+                de nuevos ciclos.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <div class="flor">🌼</div>
+
+            <h3>Flores silvestres</h3>
+
+            <p>
+                Pequeñas maravillas de la naturaleza
+                que esconden historias sorprendentes
+                y una belleza especial.
+            </p>
+
+        </article>
+
+    </div>
+
+    <div style="text-align:center; margin-top:35px;">
+
+        <p>
+            Este jardín irá creciendo poco a poco,
+            flor a flor, joya a joya.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="creaciones" class="creaciones">
+
+    <div class="creaciones-contenido">
+
+        <div class="section-title">
+
+            <h2>Mis creaciones</h2>
+
+            <p>Pequeñas piezas, grandes historias</p>
+
+        </div>
+
+        <div class="intro">
+
+            <p>
+                Cada creación tiene su propia esencia.
+                Me gusta imaginar que cada joya guarda
+                un pedacito de naturaleza y una historia
+                que merece ser contada.
+            </p>
+
+        </div>
+
+        <div class="cards" style="margin-top:35px;">
+
+            <article class="card">
+
+                <h3>Inspiración floral</h3>
+
+                <p>
+                    Creaciones inspiradas en la belleza,
+                    los colores y las formas de las flores.
+                </p>
+
+            </article>
+
+            <article class="card">
+
+                <h3>Piezas únicas</h3>
+
+                <p>
+                    Un espacio para descubrir mis trabajos
+                    y los detalles que hacen especial
+                    cada creación.
+                </p>
+
+            </article>
+
+            <article class="card">
+
+                <h3>Arte y naturaleza</h3>
+
+                <p>
+                    La naturaleza como fuente de inspiración
+                    y el arte como forma de expresión.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="novedades">
+
+    <div class="section-title">
+
+        <h2>Novedades</h2>
+
+        <p>Noticias de nuestro pequeño universo</p>
+
+    </div>
+
+    <div class="novedades">
+
+        <h3>El jardín está comenzando a florecer</h3>
+
+        <p>
+            Muy pronto iremos descubriendo nuevas flores,
+            nuevas creaciones y pequeñas historias
+            que compartir.
+        </p>
+
+        <div class="decoracion">✧ ❀ ✧</div>
+
+        <p>
+            Gracias por acompañarme en este viaje creativo.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="firma">Joana's Art</div>
+
+    <p>Jardín de Joyas · Arte inspirado en la naturaleza</p>
+
+    <p>Un espacio personal, artístico e informativo.</p>
+
+    <p style="margin-top:15px;">
+        © Joana's Art
+    </p>
+
+</footer>
+
 </body>
 </html>
