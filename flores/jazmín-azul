@@ -6,280 +6,126 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#faf6f1">
 <title>Jazmín azul | Jardín de Joyas — Joana's Art</title>
-
 <style>
 :root {
-  --fondo: #faf6f1;
-  --crema: #f1e5dc;
-  --rosa: #d9b8b8;
-  --rosa-oscuro: #9b6f73;
-  --azul: #7189a8;
-  --dorado: #b69a63;
-  --texto: #514542;
-  --blanco: #fffdfb;
+  --fondo:#faf6f1; --crema:#f1e5dc; --rosa:#d9b8b8;
+  --rosa-oscuro:#9b6f73; --azul:#7189a8; --dorado:#b69a63;
+  --texto:#514542; --blanco:#fffdfb;
 }
-
-* { box-sizing: border-box; }
-
+* { box-sizing:border-box; }
 body {
-  margin: 0;
-  color: var(--texto);
-  background: var(--fondo);
-  font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.7;
+  margin:0; color:var(--texto); background:var(--fondo);
+  font-family:Georgia,"Times New Roman",serif; line-height:1.7;
 }
-
 header {
-  padding: 28px 18px 18px;
-  text-align: center;
-  background: linear-gradient(180deg, var(--crema), var(--fondo));
-  border-bottom: 1px solid rgba(182,154,99,.35);
+  padding:28px 18px 18px; text-align:center;
+  background:linear-gradient(180deg,var(--crema),var(--fondo));
+  border-bottom:1px solid rgba(182,154,99,.35);
 }
-
 .marca {
-  margin: 0;
-  color: var(--rosa-oscuro);
-  font-size: clamp(1.7rem, 5vw, 2.5rem);
-  letter-spacing: .04em;
-  font-style: italic;
+  margin:0; color:var(--rosa-oscuro);
+  font-size:clamp(1.7rem,5vw,2.5rem);
+  letter-spacing:.04em; font-style:italic;
 }
-
 .submarca {
-  margin: 2px 0 0;
-  color: var(--dorado);
-  letter-spacing: .2em;
-  text-transform: uppercase;
-  font-size: .72rem;
+  margin:2px 0 0; color:var(--dorado);
+  letter-spacing:.2em; text-transform:uppercase; font-size:.72rem;
 }
-
-main {
-  width: min(900px, calc(100% - 32px));
-  margin: 34px auto 54px;
-}
-
+main { width:min(900px,calc(100% - 32px)); margin:34px auto 54px; }
 .ficha {
-  padding: clamp(22px, 5vw, 44px);
-  background: var(--blanco);
-  border: 1px solid rgba(182,154,99,.38);
-  border-radius: 20px;
-  box-shadow: 0 12px 35px rgba(90,65,55,.07);
+  padding:clamp(22px,5vw,44px); background:var(--blanco);
+  border:1px solid rgba(182,154,99,.38); border-radius:20px;
+  box-shadow:0 12px 35px rgba(90,65,55,.07);
 }
-
 .eyebrow {
-  margin: 0 0 8px;
-  color: var(--dorado);
-  text-align: center;
-  text-transform: uppercase;
-  letter-spacing: .18em;
-  font-size: .72rem;
+  margin:0 0 8px; color:var(--dorado); text-align:center;
+  text-transform:uppercase; letter-spacing:.18em; font-size:.72rem;
 }
-
 h1 {
-  margin: 0;
-  color: var(--azul);
-  text-align: center;
-  font-size: clamp(2rem, 6vw, 3.2rem);
-  font-weight: normal;
-  line-height: 1.2;
+  margin:0; color:var(--azul); text-align:center;
+  font-size:clamp(2rem,6vw,3.2rem); font-weight:normal; line-height:1.2;
 }
-
-.cientifico {
-  margin: 8px 0 26px;
-  text-align: center;
-  color: #887a72;
-  font-style: italic;
-}
-
+.cientifico { margin:8px 0 26px; text-align:center; color:#887a72; font-style:italic; }
 .foto {
-  min-height: 210px;
-  display: grid;
-  place-items: center;
-  margin: 0 auto 30px;
-  padding: 24px;
-  border-radius: 16px;
-  border: 1px dashed rgba(113,137,168,.65);
-  background: linear-gradient(135deg, #edf1f7, #fbf8f3);
-  color: var(--azul);
-  text-align: center;
+  min-height:210px; display:grid; place-items:center; margin:0 auto 30px;
+  padding:24px; border-radius:16px; border:1px dashed rgba(113,137,168,.65);
+  background:linear-gradient(135deg,#edf1f7,#fbf8f3); color:var(--azul); text-align:center;
 }
-
-.foto span { max-width: 430px; }
-
+.foto span { max-width:430px; }
 h2 {
-  margin: 28px 0 8px;
-  color: var(--azul);
-  font-size: 1.35rem;
-  font-weight: normal;
-  border-bottom: 1px solid rgba(182,154,99,.35);
-  padding-bottom: 5px;
+  margin:28px 0 8px; color:var(--azul); font-size:1.35rem;
+  font-weight:normal; border-bottom:1px solid rgba(182,154,99,.35); padding-bottom:5px;
 }
-
-p { margin: 8px 0 14px; }
-
+p { margin:8px 0 14px; }
 .datos {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-  gap: 12px;
-  margin: 22px 0;
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:12px; margin:22px 0;
 }
-
-.dato {
-  padding: 14px 16px;
-  background: #f5f6f8;
-  border-left: 3px solid var(--azul);
-  border-radius: 8px;
-}
-
-.dato strong {
-  display: block;
-  color: var(--azul);
-  font-weight: normal;
-  font-size: .9rem;
-}
-
-.qr {
-  margin: 34px auto 8px;
-  text-align: center;
-}
-
+.dato { padding:14px 16px; background:#f5f6f8; border-left:3px solid var(--azul); border-radius:8px; }
+.dato strong { display:block; color:var(--azul); font-weight:normal; font-size:.9rem; }
+.qr { margin:34px auto 8px; text-align:center; }
 #qrcode {
-  display: inline-block;
-  padding: 12px;
-  background: white;
-  border: 1px solid rgba(182,154,99,.45);
-  border-radius: 12px;
-  min-width: 150px;
-  min-height: 150px;
+  display:inline-block; padding:12px; background:white;
+  border:1px solid rgba(182,154,99,.45); border-radius:12px;
+  min-width:150px; min-height:150px;
 }
-
-#qrcode img, #qrcode canvas {
-  display: block;
-  margin: auto;
-}
-
-.qr p {
-  color: #887a72;
-  font-size: .9rem;
-}
-
+#qrcode img,#qrcode canvas { display:block; margin:auto; }
+.qr p { color:#887a72; font-size:.9rem; }
 .volver {
-  display: inline-block;
-  margin: 26px auto 0;
-  padding: 11px 22px;
-  color: white;
-  background: var(--azul);
-  border-radius: 30px;
-  text-decoration: none;
-  transition: background .2s ease;
+  display:inline-block; margin:26px auto 0; padding:11px 22px;
+  color:white; background:var(--azul); border-radius:30px;
+  text-decoration:none; transition:background .2s ease;
 }
-
-.volver:hover { background: #536d8d; }
-
-.centrado { text-align: center; }
-
-footer {
-  padding: 18px;
-  text-align: center;
-  color: #8d7b73;
-  font-size: .85rem;
-}
+.volver:hover { background:#536d8d; }
+.centrado { text-align:center; }
+footer { padding:18px; text-align:center; color:#8d7b73; font-size:.85rem; }
 </style>
 </head>
-
 <body>
-
 <header>
   <p class="marca">Joana's Art</p>
   <p class="submarca">Jardín de Joyas</p>
 </header>
-
 <main>
 <article class="ficha">
-
 <p class="eyebrow">Colección botánica</p>
-
 <h1>Jazmín azul</h1>
 <p class="cientifico">Plumbago auriculata</p>
-
 <div class="foto" role="img" aria-label="Espacio reservado para la fotografía del jazmín azul">
 <span>
 Pequeñas flores azules que parecen guardar un pedacito de cielo.<br>
 <em>Espacio reservado para la fotografía de la flor y su joya.</em>
 </span>
 </div>
-
 <p>
 El jazmín azul, conocido también como celestina o plumbago,
 es un arbusto ornamental muy apreciado por sus delicadas flores
 azul celeste, que se agrupan formando preciosos ramilletes.
 Su floración abundante aporta frescura y color al jardín.
 </p>
-
 <div class="datos">
-
-<div class="dato">
-<strong>Nombre científico</strong>
-<em>Plumbago auriculata</em>
+<div class="dato"><strong>Nombre científico</strong><em>Plumbago auriculata</em></div>
+<div class="dato"><strong>Familia</strong>Plumbaginaceae</div>
+<div class="dato"><strong>Origen</strong>Sudáfrica</div>
+<div class="dato"><strong>Floración</strong>Primavera, verano y otoño en climas suaves</div>
 </div>
-
-<div class="dato">
-<strong>Familia</strong>
-Plumbaginaceae
-</div>
-
-<div class="dato">
-<strong>Origen</strong>
-Sudáfrica
-</div>
-
-<div class="dato">
-<strong>Floración</strong>
-Primavera, verano y otoño en climas suaves
-</div>
-
-</div>
-
 <h2>El encanto del azul celeste</h2>
-
 <p>
 Sus flores presentan cinco pétalos de un delicado color azul,
 aunque existen variedades blancas. Se reúnen en racimos
 y crean una imagen ligera y romántica.
 </p>
-
 <p>
 Es una planta de crecimiento vigoroso que puede utilizarse
 como arbusto, trepadora apoyada o planta ornamental en maceta.
 </p>
-
 <h2>Cuidados y cultivo</h2>
-
-<p>
-<strong>Luz:</strong> prefiere lugares soleados, aunque tolera
-la semisombra luminosa.
-</p>
-
-<p>
-<strong>Riego:</strong> regular durante los meses cálidos,
-dejando que la tierra se seque ligeramente entre riegos.
-</p>
-
-<p>
-<strong>Suelo:</strong> fértil y con buen drenaje.
-</p>
-
-<p>
-<strong>Poda:</strong> admite podas para controlar su crecimiento
-y favorecer una forma compacta.
-</p>
-
-<p>
-<strong>Temperatura:</strong> agradece los climas templados
-y necesita protección frente a las heladas intensas.
-</p>
-
+<p><strong>Luz:</strong> prefiere lugares soleados, aunque tolera la semisombra luminosa.</p>
+<p><strong>Riego:</strong> regular durante los meses cálidos, dejando que la tierra se seque ligeramente entre riegos.</p>
+<p><strong>Suelo:</strong> fértil y con buen drenaje.</p>
+<p><strong>Poda:</strong> admite podas para controlar su crecimiento y favorecer una forma compacta.</p>
+<p><strong>Temperatura:</strong> agradece los climas templados y necesita protección frente a las heladas intensas.</p>
 <h2>Su lugar en el Jardín de Joyas</h2>
-
 <p>
 El jazmín azul nos regala la serenidad de los colores del cielo.
 Sus pequeñas flores parecen delicadas piedras preciosas
@@ -287,30 +133,19 @@ que la naturaleza ha colocado entre sus hojas.
 Una inspiración perfecta para transformar la belleza
 de una flor en una joya especial.
 </p>
-
 <div class="qr">
 <div id="qrcode" aria-label="Código QR de esta ficha"></div>
 <p>Escanea el código para volver a visitar esta ficha botánica.</p>
 </div>
-
 <div class="centrado">
-<a class="volver" href="../jard%C3%ADn.html">
-Volver al Jardín de Joyas
-</a>
+<a class="volver" href="../jard%C3%ADn.html">Volver al Jardín de Joyas</a>
 </div>
-
 </article>
 </main>
-
-<footer>
-Joana's Art · Jardín de Joyas
-</footer>
-
+<footer>Joana's Art · Jardín de Joyas</footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-
 <script>
 const qr = document.getElementById("qrcode");
-
 if (window.QRCode && qr) {
   new QRCode(qr, {
     text: window.location.href,
@@ -324,6 +159,5 @@ if (window.QRCode && qr) {
   qr.textContent = "Abre esta página para consultar su enlace.";
 }
 </script>
-
 </body>
 </html>
