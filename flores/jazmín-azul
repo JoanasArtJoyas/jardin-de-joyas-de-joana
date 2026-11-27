@@ -4,188 +4,325 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jazmín azul | Joana's Art</title>
+<meta name="theme-color" content="#faf6f1">
+<title>Jazmín azul | Jardín de Joyas — Joana's Art</title>
+
 <style>
 :root {
-  --crema: #faf6f1;
-  --rosa-oscuro: #b98589;
-  --dorado: #b89a69;
-  --texto: #554746;
+  --fondo: #faf6f1;
+  --crema: #f1e5dc;
+  --rosa: #d9b8b8;
+  --rosa-oscuro: #9b6f73;
+  --azul: #7189a8;
+  --dorado: #b69a63;
+  --texto: #514542;
+  --blanco: #fffdfb;
 }
+
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
-  background: var(--crema);
   color: var(--texto);
-  font-family: Georgia, serif;
+  background: var(--fondo);
+  font-family: Georgia, "Times New Roman", serif;
   line-height: 1.7;
 }
+
 header {
+  padding: 28px 18px 18px;
   text-align: center;
-  padding: 35px 20px 20px;
+  background: linear-gradient(180deg, var(--crema), var(--fondo));
+  border-bottom: 1px solid rgba(182,154,99,.35);
 }
-.logo {
+
+.marca {
+  margin: 0;
   color: var(--rosa-oscuro);
-  font-size: 30px;
+  font-size: clamp(1.7rem, 5vw, 2.5rem);
+  letter-spacing: .04em;
   font-style: italic;
 }
-header p {
+
+.submarca {
+  margin: 2px 0 0;
   color: var(--dorado);
-  letter-spacing: 3px;
-  font-size: 11px;
+  letter-spacing: .2em;
   text-transform: uppercase;
+  font-size: .72rem;
 }
+
 main {
-  max-width: 900px;
-  margin: auto;
-  padding: 15px 22px 50px;
+  width: min(900px, calc(100% - 32px));
+  margin: 34px auto 54px;
 }
-.hero { text-align: center; }
-.hero img {
-  width: 100%;
-  max-height: 440px;
-  object-fit: cover;
-  border-radius: 5px;
+
+.ficha {
+  padding: clamp(22px, 5vw, 44px);
+  background: var(--blanco);
+  border: 1px solid rgba(182,154,99,.38);
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(90,65,55,.07);
 }
-h1 {
-  font-size: 42px;
-  font-weight: normal;
-  color: var(--rosa-oscuro);
-  margin: 20px 0 0;
-}
-.subtitle {
+
+.eyebrow {
+  margin: 0 0 8px;
   color: var(--dorado);
-  font-style: italic;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-size: .72rem;
 }
-section {
-  background: white;
-  padding: 25px;
-  margin-top: 24px;
-  border: 1px solid #eee3dc;
-  border-radius: 5px;
-}
-h2 {
-  color: var(--rosa-oscuro);
+
+h1 {
+  margin: 0;
+  color: var(--azul);
+  text-align: center;
+  font-size: clamp(2rem, 6vw, 3.2rem);
   font-weight: normal;
-  font-size: 23px;
-  margin-top: 0;
+  line-height: 1.2;
 }
-.botanical {
+
+.cientifico {
+  margin: 8px 0 26px;
+  text-align: center;
+  color: #887a72;
   font-style: italic;
-  color: #947a75;
 }
-.jewel {
+
+.foto {
+  min-height: 210px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 30px;
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px dashed rgba(113,137,168,.65);
+  background: linear-gradient(135deg, #edf1f7, #fbf8f3);
+  color: var(--azul);
   text-align: center;
-  border: 1px dashed #b5c5d5;
-  padding: 25px;
-  background: #f8fafc;
 }
+
+.foto span { max-width: 430px; }
+
+h2 {
+  margin: 28px 0 8px;
+  color: var(--azul);
+  font-size: 1.35rem;
+  font-weight: normal;
+  border-bottom: 1px solid rgba(182,154,99,.35);
+  padding-bottom: 5px;
+}
+
+p { margin: 8px 0 14px; }
+
+.datos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.dato {
+  padding: 14px 16px;
+  background: #f5f6f8;
+  border-left: 3px solid var(--azul);
+  border-radius: 8px;
+}
+
+.dato strong {
+  display: block;
+  color: var(--azul);
+  font-weight: normal;
+  font-size: .9rem;
+}
+
 .qr {
+  margin: 34px auto 8px;
   text-align: center;
-  margin: 35px auto;
 }
-.qr img {
-  width: 150px;
-  height: 150px;
-}
-a { color: var(--rosa-oscuro); }
-.back {
+
+#qrcode {
   display: inline-block;
+  padding: 12px;
+  background: white;
+  border: 1px solid rgba(182,154,99,.45);
+  border-radius: 12px;
+  min-width: 150px;
+  min-height: 150px;
+}
+
+#qrcode img, #qrcode canvas {
+  display: block;
+  margin: auto;
+}
+
+.qr p {
+  color: #887a72;
+  font-size: .9rem;
+}
+
+.volver {
+  display: inline-block;
+  margin: 26px auto 0;
+  padding: 11px 22px;
+  color: white;
+  background: var(--azul);
+  border-radius: 30px;
   text-decoration: none;
-  border: 1px solid var(--dorado);
-  padding: 9px 22px;
-  margin-top: 20px;
+  transition: background .2s ease;
 }
+
+.volver:hover { background: #536d8d; }
+
+.centrado { text-align: center; }
+
 footer {
+  padding: 18px;
   text-align: center;
-  padding: 25px;
-  color: #9c8580;
-  font-size: 13px;
-}
-@media(max-width:600px) {
-  h1 { font-size: 34px; }
-  section { padding: 20px; }
+  color: #8d7b73;
+  font-size: .85rem;
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">Joana's Art</div>
-  <p>Jardín de Joyas</p>
+  <p class="marca">Joana's Art</p>
+  <p class="submarca">Jardín de Joyas</p>
 </header>
 
 <main>
-  <div class="hero">
-    <img
-      src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=85"
-      alt="Flores azules delicadas">
-    <h1>Jazmín azul</h1>
-    <div class="subtitle">La delicadeza vestida de azul</div>
-  </div>
+<article class="ficha">
 
-  <section>
-    <h2>Su identidad botánica</h2>
-    <p><strong>Nombre científico:</strong>
-      <span class="botanical">Plumbago auriculata</span>.</p>
-    <p><strong>Familia:</strong> Plumbaginaceae.</p>
-    <p><strong>Origen:</strong> Sudáfrica.</p>
-    <p>Conocido popularmente como jazmín azul o celestina, es un arbusto trepador o extendido que destaca por sus delicadas flores agrupadas en racimos de tonos azul cielo.</p>
-  </section>
+<p class="eyebrow">Colección botánica</p>
 
-  <section>
-    <h2>Un secreto de la naturaleza</h2>
-    <p>Aunque recibe el nombre popular de jazmín azul, no pertenece al género botánico Jasminum.</p>
-    <p>Sus flores presentan cinco pétalos unidos en la base y forman pequeños conjuntos que parecen nubes azules sobre el verde de sus hojas.</p>
-  </section>
+<h1>Jazmín azul</h1>
+<p class="cientifico">Plumbago auriculata</p>
 
-  <section>
-    <h2>Cuidados y floración</h2>
-    <p>☀️ <strong>Luz:</strong> prefiere lugares soleados y luminosos.</p>
-    <p>💧 <strong>Riego:</strong> regular durante el crecimiento, evitando el exceso de agua.</p>
-    <p>🌿 <strong>Suelo:</strong> fértil y bien drenado.</p>
-    <p>🌸 <strong>Floración:</strong> prolongada, especialmente en primavera y verano, pudiendo extenderse en climas suaves.</p>
-  </section>
+<div class="foto" role="img" aria-label="Espacio reservado para la fotografía del jazmín azul">
+<span>
+Pequeñas flores azules que parecen guardar un pedacito de cielo.<br>
+<em>Espacio reservado para la fotografía de la flor y su joya.</em>
+</span>
+</div>
 
-  <section>
-    <h2>Curiosidades</h2>
-    <p>Es una planta muy apreciada en jardines mediterráneos por su resistencia y su capacidad para cubrir muros, celosías y pérgolas.</p>
-    <p>Sus flores azuladas aportan luminosidad y frescura a cualquier espacio exterior.</p>
-  </section>
+<p>
+El jazmín azul, conocido también como celestina o plumbago,
+es un arbusto ornamental muy apreciado por sus delicadas flores
+azul celeste, que se agrupan formando preciosos ramilletes.
+Su floración abundante aporta frescura y color al jardín.
+</p>
 
-  <section>
-    <h2>Su simbolismo</h2>
-    <p>El azul de sus flores evoca serenidad, armonía, delicadeza y tranquilidad.</p>
-    <p>Una pequeña representación de la belleza sencilla y de la calma que transmite la naturaleza.</p>
-  </section>
+<div class="datos">
 
-  <section class="jewel">
-    <h2>El jazmín azul convertido en joya</h2>
-    <p>Una inspiración natural para las creaciones de Joana's Art.</p>
-    <p><em>Espacio reservado para la fotografía de la joya.</em></p>
-  </section>
+<div class="dato">
+<strong>Nombre científico</strong>
+<em>Plumbago auriculata</em>
+</div>
 
-  <div class="qr">
-    <h2>Descubre esta flor</h2>
-    <p>Escanea su código QR para acceder directamente a esta ficha.</p>
-    <img id="qr-flor" alt="Código QR de la ficha de Jazmín azul">
-  </div>
+<div class="dato">
+<strong>Familia</strong>
+Plumbaginaceae
+</div>
 
-  <div style="text-align:center">
-    <a class="back" href="../jardin.html">Volver al Jardín de Joyas</a>
-  </div>
+<div class="dato">
+<strong>Origen</strong>
+Sudáfrica
+</div>
+
+<div class="dato">
+<strong>Floración</strong>
+Primavera, verano y otoño en climas suaves
+</div>
+
+</div>
+
+<h2>El encanto del azul celeste</h2>
+
+<p>
+Sus flores presentan cinco pétalos de un delicado color azul,
+aunque existen variedades blancas. Se reúnen en racimos
+y crean una imagen ligera y romántica.
+</p>
+
+<p>
+Es una planta de crecimiento vigoroso que puede utilizarse
+como arbusto, trepadora apoyada o planta ornamental en maceta.
+</p>
+
+<h2>Cuidados y cultivo</h2>
+
+<p>
+<strong>Luz:</strong> prefiere lugares soleados, aunque tolera
+la semisombra luminosa.
+</p>
+
+<p>
+<strong>Riego:</strong> regular durante los meses cálidos,
+dejando que la tierra se seque ligeramente entre riegos.
+</p>
+
+<p>
+<strong>Suelo:</strong> fértil y con buen drenaje.
+</p>
+
+<p>
+<strong>Poda:</strong> admite podas para controlar su crecimiento
+y favorecer una forma compacta.
+</p>
+
+<p>
+<strong>Temperatura:</strong> agradece los climas templados
+y necesita protección frente a las heladas intensas.
+</p>
+
+<h2>Su lugar en el Jardín de Joyas</h2>
+
+<p>
+El jazmín azul nos regala la serenidad de los colores del cielo.
+Sus pequeñas flores parecen delicadas piedras preciosas
+que la naturaleza ha colocado entre sus hojas.
+Una inspiración perfecta para transformar la belleza
+de una flor en una joya especial.
+</p>
+
+<div class="qr">
+<div id="qrcode" aria-label="Código QR de esta ficha"></div>
+<p>Escanea el código para volver a visitar esta ficha botánica.</p>
+</div>
+
+<div class="centrado">
+<a class="volver" href="../jardin.html">
+Volver al Jardín de Joyas
+</a>
+</div>
+
+</article>
 </main>
 
 <footer>
-  Joana's Art · Jardín de Joyas
-  <br>La naturaleza convertida en arte.
+Joana's Art · Jardín de Joyas
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
 <script>
-const direccion = window.location.href;
-document.getElementById("qr-flor").src =
-  "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data="
-  + encodeURIComponent(direccion);
+const qr = document.getElementById("qrcode");
+
+if (window.QRCode && qr) {
+  new QRCode(qr, {
+    text: window.location.href,
+    width: 128,
+    height: 128,
+    colorDark: "#514542",
+    colorLight: "#ffffff",
+    correctLevel: QRCode.CorrectLevel.H
+  });
+} else if (qr) {
+  qr.textContent = "Abre esta página para consultar su enlace.";
+}
 </script>
 
 </body>
