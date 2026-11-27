@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>La Rosa | Jardín de Joyas</title>
+
+<style>
+:root {
+    --fondo: #faf6f1;
+    --crema: #f1e5dc;
+    --rosa: #d9b8b8;
+    --rosa-oscuro: #b98589;
+    --dorado: #b89a69;
+    --texto: #574840;
+    --blanco: #fff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.8;
+}
+
+header {
+    text-align: center;
+    padding: 25px 20px;
+}
+
+header a {
+    color: var(--dorado);
+    text-decoration: none;
+}
+
+.portada {
+    min-height: 440px;
+    background:
+        linear-gradient(rgba(55, 30, 30, .12), rgba(55, 30, 30, .28)),
+        url("https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=1800&q=85");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.portada-texto {
+    background: rgba(250,246,241,.91);
+    text-align: center;
+    padding: 35px;
+    max-width: 650px;
+}
+
+.portada h1 {
+    color: var(--rosa-oscuro);
+    font-size: 3rem;
+    font-weight: normal;
+}
+
+.portada p {
+    color: var(--dorado);
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+main {
+    max-width: 950px;
+    margin: auto;
+    padding: 55px 22px;
+}
+
+h2 {
+    color: var(--rosa-oscuro);
+    font-size: 1.9rem;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+.intro {
+    text-align: center;
+    font-size: 1.13rem;
+}
+
+.dato {
+    background: var(--crema);
+    padding: 28px;
+    margin: 25px 0;
+    border-left: 3px solid var(--dorado);
+}
+
+.dato strong {
+    color: var(--rosa-oscuro);
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.significado {
+    background: #f3e8e4;
+    padding: 30px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.significado p {
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+.joya {
+    background: var(--blanco);
+    border: 1px solid #eadbd2;
+    padding: 30px;
+    text-align: center;
+}
+
+.joya h2 {
+    margin-bottom: 10px;
+}
+
+.decoracion {
+    color: var(--dorado);
+    text-align: center;
+    font-size: 1.6rem;
+    margin: 20px;
+}
+
+.volver {
+    text-align: center;
+    margin: 45px 0 15px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 1px solid var(--dorado);
+    color: var(--texto);
+    text-decoration: none;
+}
+
+.boton:hover {
+    background: var(--rosa);
+    color: white;
+}
+
+footer {
+    background: #e9dcd3;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer a {
+    color: var(--rosa-oscuro);
+    text-decoration: none;
+}
+
+@media(max-width:600px) {
+    .portada {
+        min-height: 350px;
+    }
+
+    .portada h1 {
+        font-size: 2.3rem;
+    }
+
+    .portada-texto {
+        padding: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="../index.html">Joana's Art</a>
+    <span> · </span>
+    <a href="../jardin.html">Jardín de Joyas</a>
+</header>
+
+<div class="portada">
+    <div class="portada-texto">
+        <h1>La Rosa</h1>
+        <p>La reina de las flores</p>
+        <div class="decoracion">❀ ✧ ❀</div>
+        <p>Una historia de belleza, amor y misterio</p>
+    </div>
+</div>
+
+<main>
+
+    <section class="intro">
+        <p>
+            Pocas flores han despertado tanta admiración
+            como la rosa. Su belleza, su perfume y la
+            variedad de sus formas y colores la han
+            convertido en una de las flores más queridas
+            y representadas a lo largo de la historia.
+        </p>
+    </section>
+
+    <section>
+        <h2>Su identidad botánica</h2>
+
+        <p>
+            La rosa pertenece al género <em>Rosa</em>,
+            dentro de la familia de las rosáceas.
+            Es un grupo de plantas que comprende numerosas
+            especies y miles de variedades cultivadas.
+        </p>
+
+        <div class="dato">
+            <p><strong>Nombre científico:</strong> Rosa</p>
+            <p><strong>Familia:</strong> Rosaceae</p>
+            <p><strong>Origen:</strong> principalmente del hemisferio norte.</p>
+            <p><strong>Tipo de planta:</strong> arbusto o trepadora, según la especie.</p>
+            <p><strong>Floración:</strong> depende de la especie y variedad; muchas florecen en primavera y verano.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>Curiosidades que quizá no conocías</h2>
+
+        <ul>
+            <li>
+                Las rosas existen en una enorme diversidad
+                de tamaños, formas, colores y perfumes.
+            </li>
+            <li>
+                Sus tallos pueden presentar aguijones,
+                que ayudan a proteger la planta.
+            </li>
+            <li>
+                El fruto de algunas rosas se conoce como
+                escaramujo y puede contener vitamina C.
+            </li>
+            <li>
+                La rosa ha inspirado obras de arte,
+                literatura, perfumes y jardines durante siglos.
+            </li>
+            <li>
+                Los pétalos de algunas variedades se utilizan
+                en gastronomía y en la elaboración de productos
+                aromáticos.
+            </li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Una flor con historia</h2>
+
+        <p>
+            La rosa ha estado presente en distintas
+            civilizaciones y culturas. Fue apreciada
+            en la Antigüedad y adquirió un lugar destacado
+            en jardines, ceremonias, pinturas y poemas.
+        </p>
+
+        <p>
+            Con el paso del tiempo se convirtió en una
+            de las grandes protagonistas del lenguaje
+            de las flores, transmitiendo sentimientos
+            que a veces las palabras no alcanzan a expresar.
+        </p>
+    </section>
+
+    <section class="significado">
+        <h2>El lenguaje de la rosa</h2>
+
+        <p>
+            La rosa roja suele asociarse al amor y la pasión.
+            La blanca evoca pureza y serenidad; la rosa,
+            gratitud y admiración; y la amarilla,
+            alegría y amistad.
+        </p>
+
+        <div class="decoracion">❀</div>
+
+        <p>
+            Cada color cuenta una historia diferente.
+        </p>
+    </section>
+
+    <section>
+        <h2>La rosa y el mundo de las joyas</h2>
+
+        <div class="joya">
+            <h2>Una flor convertida en inspiración</h2>
+
+            <p>
+                La rosa reúne delicadeza, fuerza y belleza.
+                Sus pétalos, sus curvas y su estructura
+                ofrecen una fuente inagotable de inspiración
+                para la creación artística.
+            </p>
+
+            <div class="decoracion">✧ ❀ ✧</div>
+
+            <p>
+                Aquí descubriremos la creación de Joana's Art
+                inspirada en esta flor.
+            </p>
+
+            <p>
+                <em>
+                    La fotografía de la joya y su historia
+                    se incorporarán a esta ficha.
+                </em>
+            </p>
+        </div>
+    </section>
+
+    <div class="volver">
+        <a class="boton" href="../jardin.html">
+            Volver al Jardín de Joyas
+        </a>
+    </div>
+
+</main>
+
+<footer>
+    <p>Joana's Art · Jardín de Joyas</p>
+    <p>Un universo de flores, arte y creatividad.</p>
+    <p><a href="../index.html">Volver a la página principal</a></p>
+</footer>
+
+</body>
+</html>
