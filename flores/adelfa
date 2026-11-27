@@ -4,188 +4,303 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adelfa | Joana's Art</title>
+
+<title>Flor de adelfa | Jardín de Joyas — Joana's Art</title>
+
 <style>
 :root {
-  --crema: #faf6f1;
-  --rosa-oscuro: #b98589;
-  --dorado: #b89a69;
-  --texto: #554746;
+    --fondo: #faf6f1;
+    --crema: #f1e5dc;
+    --rosa: #d9b8b8;
+    --rosa-oscuro: #a8797b;
+    --dorado: #b69a68;
+    --texto: #514542;
+    --blanco: #fffdfb;
 }
-* { box-sizing: border-box; }
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-  margin: 0;
-  background: var(--crema);
-  color: var(--texto);
-  font-family: Georgia, serif;
-  line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.7;
 }
+
 header {
-  text-align: center;
-  padding: 35px 20px 20px;
+    text-align: center;
+    padding: 38px 20px 28px;
+    background: var(--crema);
+    border-bottom: 1px solid #dfc9bd;
 }
-.logo {
-  color: var(--rosa-oscuro);
-  font-size: 30px;
-  font-style: italic;
+
+.marca {
+    color: var(--dorado);
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
 }
-header p {
-  color: var(--dorado);
-  letter-spacing: 3px;
-  font-size: 11px;
-  text-transform: uppercase;
+
+header h1 {
+    margin: 12px 0 5px;
+    color: var(--rosa-oscuro);
+    font-size: clamp(30px, 6vw, 43px);
+    font-weight: normal;
 }
+
+.subtitulo {
+    margin: 0;
+    font-style: italic;
+    color: #806d67;
+}
+
 main {
-  max-width: 900px;
-  margin: auto;
-  padding: 15px 22px 50px;
+    width: min(900px, 92%);
+    margin: 35px auto;
 }
-.hero { text-align: center; }
-.hero img {
-  width: 100%;
-  max-height: 440px;
-  object-fit: cover;
-  border-radius: 5px;
+
+.foto {
+    width: 100%;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #f1e5dc, #e8d4d0);
+    border: 1px solid #dfc9bd;
+    border-radius: 18px;
+    color: #806d67;
+    font-style: italic;
+    font-size: 18px;
 }
-h1 {
-  font-size: 42px;
-  font-weight: normal;
-  color: var(--rosa-oscuro);
-  margin: 20px 0 0;
+
+.introduccion {
+    text-align: center;
+    margin: 32px auto;
+    max-width: 720px;
+    font-size: 17px;
 }
-.subtitle {
-  color: var(--dorado);
-  font-style: italic;
-}
-section {
-  background: white;
-  padding: 25px;
-  margin-top: 24px;
-  border: 1px solid #eee3dc;
-  border-radius: 5px;
-}
+
 h2 {
-  color: var(--rosa-oscuro);
-  font-weight: normal;
-  font-size: 23px;
-  margin-top: 0;
+    color: var(--rosa-oscuro);
+    font-weight: normal;
+    font-size: 25px;
+    margin-top: 30px;
 }
-.botanical {
-  font-style: italic;
-  color: #947a75;
+
+.ficha {
+    background: var(--blanco);
+    padding: 24px;
+    margin: 20px 0;
+    border-radius: 15px;
+    border: 1px solid #eadbd2;
+    box-shadow: 0 4px 14px rgba(100, 70, 60, 0.05);
 }
-.jewel {
-  text-align: center;
-  border: 1px dashed #d9b8b8;
-  padding: 25px;
-  background: #fdf9f7;
+
+.dato {
+    margin: 10px 0;
 }
+
+.dato strong {
+    color: var(--dorado);
+}
+
+.aviso {
+    background: #fff1ed;
+    border: 1px solid #d9aaa0;
+    border-left: 5px solid #b66c61;
+    padding: 22px;
+    border-radius: 12px;
+    margin: 25px 0;
+}
+
+.aviso h2 {
+    color: #a34f45;
+    margin-top: 0;
+}
+
 .qr {
-  text-align: center;
-  margin: 35px auto;
+    text-align: center;
+    background: var(--crema);
+    border-radius: 15px;
+    padding: 25px;
+    margin: 35px 0;
 }
-.qr img {
-  width: 150px;
-  height: 150px;
+
+#qrcode {
+    display: inline-block;
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 12px auto;
 }
-a { color: var(--rosa-oscuro); }
-.back {
-  display: inline-block;
-  text-decoration: none;
-  border: 1px solid var(--dorado);
-  padding: 9px 22px;
-  margin-top: 20px;
+
+.volver {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: var(--rosa-oscuro);
+    padding: 12px 25px;
+    border-radius: 30px;
+    transition: background 0.3s;
 }
+
+.volver:hover {
+    background: #896365;
+}
+
 footer {
-  text-align: center;
-  padding: 25px;
-  color: #9c8580;
-  font-size: 13px;
+    text-align: center;
+    padding: 25px 15px;
+    background: var(--crema);
+    color: #806d67;
+    font-size: 14px;
+    margin-top: 45px;
 }
-@media(max-width:600px) {
-  h1 { font-size: 34px; }
-  section { padding: 20px; }
+
+@media (max-width: 600px) {
+    main {
+        width: 90%;
+    }
+
+    .foto {
+        min-height: 230px;
+    }
+
+    .ficha {
+        padding: 18px;
+    }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">Joana's Art</div>
-  <p>Jardín de Joyas</p>
+    <div class="marca">Joana's Art</div>
+    <h1>Flor de adelfa</h1>
+    <p class="subtitulo">La belleza mediterránea que florece bajo el sol</p>
 </header>
 
 <main>
-  <div class="hero">
-    <img
-      src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=85"
-      alt="Flores ornamentales en un jardín">
-    <h1>Adelfa</h1>
-    <div class="subtitle">La elegancia silvestre del Mediterráneo</div>
-  </div>
 
-  <section>
-    <h2>Su identidad botánica</h2>
-    <p><strong>Nombre científico:</strong>
-      <span class="botanical">Nerium oleander</span>.</p>
-    <p><strong>Familia:</strong> Apocynaceae.</p>
-    <p><strong>Origen:</strong> región mediterránea y zonas de Asia occidental.</p>
-    <p>La adelfa es un arbusto perenne muy característico de los paisajes mediterráneos. Destaca por sus hojas alargadas y sus flores agrupadas en ramilletes, que pueden ser rosas, blancas, rojas o salmón.</p>
-  </section>
+    <div class="foto">
+        Espacio reservado para la fotografía de la flor de adelfa
+    </div>
 
-  <section>
-    <h2>Un secreto de la naturaleza</h2>
-    <p>Sus hojas permanecen verdes durante todo el año, mientras que sus flores llenan de color los jardines durante los meses cálidos.</p>
-    <p>Es una planta extraordinariamente resistente al calor y a la sequía, por lo que se encuentra con frecuencia en carreteras, parques y jardines mediterráneos.</p>
-  </section>
+    <section class="introduccion">
+        <p>
+            La adelfa es una de las plantas más representativas del paisaje
+            mediterráneo. Sus flores, delicadas y abundantes, llenan de color
+            jardines y caminos durante los meses cálidos. Su elegancia natural
+            esconde una característica importante: toda la planta es altamente tóxica.
+        </p>
+    </section>
 
-  <section>
-    <h2>Cuidados y floración</h2>
-    <p>☀️ <strong>Luz:</strong> necesita abundante sol para desarrollarse y florecer.</p>
-    <p>💧 <strong>Riego:</strong> moderado una vez establecida; necesita más agua durante los periodos de calor intenso.</p>
-    <p>🌿 <strong>Suelo:</strong> se adapta a diferentes terrenos, preferiblemente bien drenados.</p>
-    <p>🌸 <strong>Floración:</strong> principalmente desde primavera hasta finales del verano, dependiendo del clima.</p>
-  </section>
+    <section class="ficha">
+        <h2>Su identidad botánica</h2>
 
-  <section>
-    <h2>Curiosidades</h2>
-    <p>La adelfa es una de las plantas ornamentales más resistentes del Mediterráneo. Puede soportar altas temperaturas y periodos prolongados sin lluvia.</p>
-    <p><strong>Importante:</strong> todas sus partes contienen sustancias altamente tóxicas si se ingieren. No debe utilizarse para elaborar alimentos, infusiones ni remedios caseros. Es necesario manipularla con precaución y mantenerla alejada de niños y animales.</p>
-  </section>
+        <p class="dato"><strong>Nombre común:</strong> Adelfa</p>
+        <p class="dato"><strong>Nombre científico:</strong> Nerium oleander</p>
+        <p class="dato"><strong>Familia:</strong> Apocynaceae</p>
+        <p class="dato"><strong>Origen:</strong> Región mediterránea</p>
+        <p class="dato"><strong>Tipo de planta:</strong> Arbusto perenne</p>
+        <p class="dato"><strong>Floración:</strong> Desde finales de primavera hasta el verano, y en ocasiones durante más tiempo en climas suaves.</p>
+    </section>
 
-  <section>
-    <h2>Su simbolismo</h2>
-    <p>Su presencia evoca belleza, resistencia, fortaleza y elegancia.</p>
-    <p>La adelfa representa la capacidad de florecer incluso bajo el sol más intenso, convirtiéndose en un símbolo de la naturaleza mediterránea.</p>
-  </section>
+    <section class="ficha">
+        <h2>Una flor llena de color</h2>
 
-  <section class="jewel">
-    <h2>La adelfa convertida en joya</h2>
-    <p>Una inspiración natural para las creaciones de Joana's Art.</p>
-    <p><em>Espacio reservado para la fotografía de la joya.</em></p>
-  </section>
+        <p>
+            Sus flores pueden ser blancas, rosas, rojas o de tonos salmón.
+            Existen variedades de flor sencilla y doble, agrupadas en
+            vistosos ramilletes.
+        </p>
 
-  <div class="qr">
-    <h2>Descubre esta flor</h2>
-    <p>Escanea su código QR para acceder directamente a esta ficha.</p>
-    <img id="qr-flor" alt="Código QR de la ficha de Adelfa">
-  </div>
+        <p>
+            Sus hojas son alargadas, estrechas y de color verde intenso.
+            Es un arbusto resistente que puede soportar periodos de sequía
+            una vez establecido.
+        </p>
+    </section>
 
-  <div style="text-align:center">
-    <a class="back" href="../jardin.html">Volver al Jardín de Joyas</a>
-  </div>
+    <section class="ficha">
+        <h2>Cuidados y cultivo</h2>
+
+        <p class="dato"><strong>Luz:</strong> Prefiere lugares soleados y luminosos.</p>
+        <p class="dato"><strong>Riego:</strong> Moderado. Una vez establecida, tolera bastante bien la sequía.</p>
+        <p class="dato"><strong>Suelo:</strong> Agradece los terrenos bien drenados.</p>
+        <p class="dato"><strong>Poda:</strong> Puede podarse para controlar su forma y tamaño. Es recomendable utilizar guantes.</p>
+        <p class="dato"><strong>Resistencia:</strong> Es una planta muy adaptada al calor y al clima mediterráneo.</p>
+    </section>
+
+    <section class="aviso">
+        <h2>Importante: planta altamente tóxica</h2>
+
+        <p>
+            Todas las partes de la adelfa son altamente tóxicas:
+            hojas, flores, tallos y savia. Su ingestión puede provocar
+            intoxicaciones graves.
+        </p>
+
+        <p>
+            No debe utilizarse en remedios caseros ni preparaciones
+            medicinales. Tampoco deben quemarse sus restos de poda.
+            Conviene mantenerla fuera del alcance de niños y animales
+            domésticos y utilizar guantes al manipularla.
+        </p>
+    </section>
+
+    <section class="ficha">
+        <h2>La adelfa en el Jardín de Joyas</h2>
+
+        <p>
+            Su floración generosa y sus colores intensos nos recuerdan
+            que la naturaleza combina belleza, fortaleza y respeto.
+            Una flor mediterránea que merece su propio lugar en nuestro jardín.
+        </p>
+    </section>
+
+    <section class="qr">
+        <h2>Descubre esta flor</h2>
+        <p>Escanea el código QR para volver a visitar esta ficha botánica.</p>
+        <div id="qrcode"></div>
+        <p><small>Jardín de Joyas — Joana's Art</small></p>
+    </section>
+
+    <div style="text-align:center; margin:35px 0;">
+        <a class="volver" href="../jard%C3%ADn.html">Volver al Jardín de Joyas</a>
+    </div>
+
 </main>
 
 <footer>
-  Joana's Art · Jardín de Joyas
-  <br>La naturaleza convertida en arte.
+    <p>Joana's Art · Jardín de Joyas</p>
+    <p>Un universo donde la naturaleza inspira el arte.</p>
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
 <script>
-const direccion = window.location.href;
-document.getElementById("qr-flor").src =
-  "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data="
-  + encodeURIComponent(direccion);
+const qr = document.getElementById("qrcode");
+
+if (window.QRCode && qr) {
+    new QRCode(qr, {
+        text: window.location.href,
+        width: 128,
+        height: 128,
+        colorDark: "#514542",
+        colorLight: "#ffffff",
+        correctLevel: QRCode.CorrectLevel.H
+    });
+} else if (qr) {
+    qr.textContent = "Abre esta página para consultar su enlace.";
+}
 </script>
 
 </body>
