@@ -4,188 +4,326 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vinca de Madagascar | Joana's Art</title>
+<meta name="theme-color" content="#faf6f1">
+<title>Vinca de Madagascar | Jardín de Joyas — Joana's Art</title>
+
 <style>
 :root {
-  --crema: #faf6f1;
-  --rosa-oscuro: #b98589;
-  --dorado: #b89a69;
-  --texto: #554746;
+  --fondo: #faf6f1;
+  --crema: #f1e5dc;
+  --rosa-oscuro: #9b6f73;
+  --malva: #927da7;
+  --dorado: #b69a63;
+  --texto: #514542;
+  --blanco: #fffdfb;
 }
+
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
-  background: var(--crema);
   color: var(--texto);
-  font-family: Georgia, serif;
+  background: var(--fondo);
+  font-family: Georgia, "Times New Roman", serif;
   line-height: 1.7;
 }
+
 header {
+  padding: 28px 18px 18px;
   text-align: center;
-  padding: 35px 20px 20px;
+  background: linear-gradient(180deg, var(--crema), var(--fondo));
+  border-bottom: 1px solid rgba(182,154,99,.35);
 }
-.logo {
+
+.marca {
+  margin: 0;
   color: var(--rosa-oscuro);
-  font-size: 30px;
+  font-size: clamp(1.7rem, 5vw, 2.5rem);
+  letter-spacing: .04em;
   font-style: italic;
 }
-header p {
+
+.submarca {
+  margin: 2px 0 0;
   color: var(--dorado);
-  letter-spacing: 3px;
-  font-size: 11px;
+  letter-spacing: .2em;
   text-transform: uppercase;
+  font-size: .72rem;
 }
+
 main {
-  max-width: 900px;
-  margin: auto;
-  padding: 15px 22px 50px;
+  width: min(900px, calc(100% - 32px));
+  margin: 34px auto 54px;
 }
-.hero { text-align: center; }
-.hero img {
-  width: 100%;
-  max-height: 440px;
-  object-fit: cover;
-  border-radius: 5px;
+
+.ficha {
+  padding: clamp(22px, 5vw, 44px);
+  background: var(--blanco);
+  border: 1px solid rgba(182,154,99,.38);
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(90,65,55,.07);
 }
-h1 {
-  font-size: 42px;
-  font-weight: normal;
-  color: var(--rosa-oscuro);
-  margin: 20px 0 0;
-}
-.subtitle {
+
+.eyebrow {
+  margin: 0 0 8px;
   color: var(--dorado);
-  font-style: italic;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-size: .72rem;
 }
-section {
-  background: white;
-  padding: 25px;
-  margin-top: 24px;
-  border: 1px solid #eee3dc;
-  border-radius: 5px;
-}
-h2 {
-  color: var(--rosa-oscuro);
+
+h1 {
+  margin: 0;
+  color: var(--malva);
+  text-align: center;
+  font-size: clamp(2rem, 6vw, 3.2rem);
   font-weight: normal;
-  font-size: 23px;
-  margin-top: 0;
+  line-height: 1.2;
 }
-.botanical {
+
+.cientifico {
+  margin: 8px 0 26px;
+  text-align: center;
+  color: #887a72;
   font-style: italic;
-  color: #947a75;
 }
-.jewel {
+
+.foto {
+  min-height: 210px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 30px;
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px dashed rgba(146,125,167,.65);
+  background: linear-gradient(135deg, #f1edf6, #fbf8f3);
+  color: var(--malva);
   text-align: center;
-  border: 1px dashed #d9b8b8;
-  padding: 25px;
-  background: #fdf9f7;
 }
+
+.foto span { max-width: 430px; }
+
+h2 {
+  margin: 28px 0 8px;
+  color: var(--malva);
+  font-size: 1.35rem;
+  font-weight: normal;
+  border-bottom: 1px solid rgba(182,154,99,.35);
+  padding-bottom: 5px;
+}
+
+p { margin: 8px 0 14px; }
+
+.datos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.dato {
+  padding: 14px 16px;
+  background: #f7f4f8;
+  border-left: 3px solid var(--malva);
+  border-radius: 8px;
+}
+
+.dato strong {
+  display: block;
+  color: var(--malva);
+  font-weight: normal;
+  font-size: .9rem;
+}
+
 .qr {
+  margin: 34px auto 8px;
   text-align: center;
-  margin: 35px auto;
 }
-.qr img {
-  width: 150px;
-  height: 150px;
-}
-a { color: var(--rosa-oscuro); }
-.back {
+
+#qrcode {
   display: inline-block;
+  padding: 12px;
+  background: white;
+  border: 1px solid rgba(182,154,99,.45);
+  border-radius: 12px;
+  min-width: 150px;
+  min-height: 150px;
+}
+
+#qrcode img, #qrcode canvas {
+  display: block;
+  margin: auto;
+}
+
+.qr p {
+  color: #887a72;
+  font-size: .9rem;
+}
+
+.volver {
+  display: inline-block;
+  margin: 26px auto 0;
+  padding: 11px 22px;
+  color: white;
+  background: var(--malva);
+  border-radius: 30px;
   text-decoration: none;
-  border: 1px solid var(--dorado);
-  padding: 9px 22px;
-  margin-top: 20px;
+  transition: background .2s ease;
 }
+
+.volver:hover { background: #75618b; }
+
+.centrado { text-align: center; }
+
 footer {
+  padding: 18px;
   text-align: center;
-  padding: 25px;
-  color: #9c8580;
-  font-size: 13px;
-}
-@media(max-width:600px) {
-  h1 { font-size: 34px; }
-  section { padding: 20px; }
+  color: #8d7b73;
+  font-size: .85rem;
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">Joana's Art</div>
-  <p>Jardín de Joyas</p>
+  <p class="marca">Joana's Art</p>
+  <p class="submarca">Jardín de Joyas</p>
 </header>
 
 <main>
-  <div class="hero">
-    <img
-      src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=85"
-      alt="Flores delicadas en un jardín">
-    <h1>Vinca de Madagascar</h1>
-    <div class="subtitle">La belleza que florece sin descanso</div>
-  </div>
+<article class="ficha">
 
-  <section>
-    <h2>Su identidad botánica</h2>
-    <p><strong>Nombre científico:</strong>
-      <span class="botanical">Catharanthus roseus</span>.</p>
-    <p><strong>Familia:</strong> Apocynaceae.</p>
-    <p><strong>Origen:</strong> Madagascar.</p>
-    <p>La vinca de Madagascar es una planta herbácea perenne, muy apreciada por sus flores de cinco pétalos y sus hojas verdes, brillantes y ovaladas. Es una especie ornamental especialmente popular en jardines de clima cálido.</p>
-  </section>
+<p class="eyebrow">Colección botánica</p>
 
-  <section>
-    <h2>Un secreto de la naturaleza</h2>
-    <p>Sus flores presentan una pequeña corona de cinco pétalos que se abre alrededor de un centro de color contrastado.</p>
-    <p>Podemos encontrar variedades de color blanco, rosa, fucsia, rojo y tonos violetas, algunas con un delicado ojo central de otro color.</p>
-  </section>
+<h1>Vinca de Madagascar</h1>
+<p class="cientifico">Catharanthus roseus</p>
 
-  <section>
-    <h2>Cuidados y floración</h2>
-    <p>☀️ <strong>Luz:</strong> prefiere lugares soleados o con mucha luminosidad.</p>
-    <p>💧 <strong>Riego:</strong> moderado, dejando secar ligeramente la superficie del sustrato entre riegos.</p>
-    <p>🌿 <strong>Suelo:</strong> ligero, fértil y bien drenado.</p>
-    <p>🌸 <strong>Floración:</strong> muy prolongada en climas cálidos, especialmente desde primavera hasta otoño.</p>
-  </section>
+<div class="foto" role="img" aria-label="Espacio reservado para la fotografía de la vinca de Madagascar">
+<span>
+Cinco delicados pétalos que parecen abrirse como pequeñas estrellas de color.<br>
+<em>Espacio reservado para la fotografía de la flor y su joya.</em>
+</span>
+</div>
 
-  <section>
-    <h2>Curiosidades</h2>
-    <p>Es una planta tropical que se adapta muy bien a los jardines mediterráneos durante los meses cálidos.</p>
-    <p>Contiene alcaloides naturales de gran interés científico y farmacológico. Sin embargo, toda la planta puede resultar tóxica si se ingiere, por lo que debe mantenerse alejada de niños y animales.</p>
-  </section>
+<p>
+La vinca de Madagascar es una planta ornamental muy apreciada
+por su abundante floración y su extraordinaria resistencia.
+Sus flores, de cinco pétalos, destacan sobre un follaje verde
+brillante y aportan color durante buena parte del año en climas cálidos.
+</p>
 
-  <section>
-    <h2>Su simbolismo</h2>
-    <p>La vinca de Madagascar evoca la constancia, la vitalidad, la renovación y la belleza que se mantiene incluso en condiciones difíciles.</p>
-    <p>Una flor que representa la fuerza de la naturaleza y la alegría de vivir.</p>
-  </section>
+<div class="datos">
 
-  <section class="jewel">
-    <h2>La vinca convertida en joya</h2>
-    <p>Una inspiración natural para las creaciones de Joana's Art.</p>
-    <p><em>Espacio reservado para la fotografía de la joya.</em></p>
-  </section>
+<div class="dato">
+<strong>Nombre científico</strong>
+<em>Catharanthus roseus</em>
+</div>
 
-  <div class="qr">
-    <h2>Descubre esta flor</h2>
-    <p>Escanea su código QR para acceder directamente a esta ficha.</p>
-    <img id="qr-flor" alt="Código QR de la ficha de Vinca de Madagascar">
-  </div>
+<div class="dato">
+<strong>Familia</strong>
+Apocynaceae
+</div>
 
-  <div style="text-align:center">
-    <a class="back" href="../jardin.html">Volver al Jardín de Joyas</a>
-  </div>
+<div class="dato">
+<strong>Origen</strong>
+Madagascar
+</div>
+
+<div class="dato">
+<strong>Floración</strong>
+Primavera, verano y otoño; puede prolongarse en climas suaves
+</div>
+
+</div>
+
+<h2>La delicadeza de cinco pétalos</h2>
+
+<p>
+Sus flores pueden ser rosas, blancas, malvas o rojizas,
+a menudo con un centro de color diferente que les aporta
+un contraste muy especial.
+</p>
+
+<p>
+Es una planta de porte compacto, ideal para macetas,
+jardineras y borduras. Su capacidad para florecer durante
+largos periodos la convierte en una presencia alegre en el jardín.
+</p>
+
+<h2>Cuidados y cultivo</h2>
+
+<p>
+<strong>Luz:</strong> prefiere lugares soleados y luminosos.
+Tolera la semisombra, aunque puede florecer menos.
+</p>
+
+<p>
+<strong>Riego:</strong> moderado. Conviene dejar secar ligeramente
+la superficie del sustrato entre riegos.
+</p>
+
+<p>
+<strong>Suelo:</strong> ligero, fértil y con buen drenaje.
+</p>
+
+<p>
+<strong>Temperatura:</strong> necesita calor y no tolera
+las heladas.
+</p>
+
+<p>
+<strong>Curiosidad:</strong> aunque es muy resistente,
+todas sus partes contienen alcaloides tóxicos si se ingieren.
+Debe mantenerse alejada de niños y animales.
+</p>
+
+<h2>Su lugar en el Jardín de Joyas</h2>
+
+<p>
+La vinca de Madagascar nos inspira con su sencillez
+y su capacidad para llenar de color cualquier rincón.
+Sus cinco pétalos parecen pequeñas piezas de una joya natural,
+una muestra de que la elegancia también se encuentra
+en las formas más delicadas.
+</p>
+
+<div class="qr">
+<div id="qrcode" aria-label="Código QR de esta ficha"></div>
+<p>Escanea el código para volver a visitar esta ficha botánica.</p>
+</div>
+
+<div class="centrado">
+<a class="volver" href="../jardin.html">
+Volver al Jardín de Joyas
+</a>
+</div>
+
+</article>
 </main>
 
 <footer>
-  Joana's Art · Jardín de Joyas
-  <br>La naturaleza convertida en arte.
+Joana's Art · Jardín de Joyas
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
 <script>
-const direccion = window.location.href;
-document.getElementById("qr-flor").src =
-  "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data="
-  + encodeURIComponent(direccion);
+const qr = document.getElementById("qrcode");
+
+if (window.QRCode && qr) {
+  new QRCode(qr, {
+    text: window.location.href,
+    width: 128,
+    height: 128,
+    colorDark: "#514542",
+    colorLight: "#ffffff",
+    correctLevel: QRCode.CorrectLevel.H
+  });
+} else if (qr) {
+  qr.textContent = "Abre esta página para consultar su enlace.";
+}
 </script>
 
 </body>
