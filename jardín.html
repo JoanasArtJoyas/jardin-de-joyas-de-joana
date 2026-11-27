@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jardín de Joyas | Joana's Art</title>
+
+<style>
+:root {
+    --fondo: #faf6f1;
+    --crema: #f1e5dc;
+    --rosa: #d9b8b8;
+    --rosa-oscuro: #b98589;
+    --dorado: #b89a69;
+    --texto: #574840;
+    --blanco: #fff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+header {
+    text-align: center;
+    padding: 45px 20px 30px;
+}
+
+header a {
+    color: var(--dorado);
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+header h1 {
+    color: var(--rosa-oscuro);
+    font-size: 2.8rem;
+    font-weight: normal;
+    margin: 15px 0 5px;
+}
+
+header p {
+    color: var(--dorado);
+    font-style: italic;
+}
+
+.introduccion {
+    max-width: 760px;
+    margin: 20px auto 45px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.introduccion p {
+    font-size: 1.1rem;
+}
+
+.decoracion {
+    color: var(--dorado);
+    font-size: 1.7rem;
+    margin: 20px 0;
+}
+
+h2 {
+    color: var(--rosa-oscuro);
+    font-size: 2rem;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: var(--dorado);
+    font-style: italic;
+    margin-bottom: 35px;
+}
+
+.jardin {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px 65px;
+}
+
+.flores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.flor {
+    background: var(--blanco);
+    border: 1px solid #eadbd2;
+    border-radius: 6px;
+    padding: 28px 20px;
+    text-align: center;
+}
+
+.flor .simbolo {
+    font-size: 3.2rem;
+    margin-bottom: 10px;
+}
+
+.flor h3 {
+    color: var(--rosa-oscuro);
+    font-weight: normal;
+    font-size: 1.55rem;
+    margin-bottom: 5px;
+}
+
+.nombre-cientifico {
+    color: var(--dorado);
+    font-style: italic;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.flor p {
+    font-size: 0.98rem;
+    margin-bottom: 15px;
+}
+
+.flor a {
+    display: inline-block;
+    color: var(--rosa-oscuro);
+    text-decoration: none;
+    border-bottom: 1px solid var(--dorado);
+    padding-bottom: 3px;
+}
+
+.qr {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid #eee2da;
+}
+
+.qr img {
+    width: 125px;
+    height: 125px;
+    display: block;
+    margin: 10px auto;
+}
+
+.qr small {
+    color: #8a776d;
+}
+
+.qr-general {
+    max-width: 650px;
+    margin: 0 auto 65px;
+    padding: 35px 20px;
+    background: var(--crema);
+    text-align: center;
+    border-radius: 6px;
+}
+
+.qr-general img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: 20px auto;
+}
+
+.qr-general h2 {
+    font-size: 1.7rem;
+}
+
+footer {
+    background: #e9dcd3;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer a {
+    color: var(--rosa-oscuro);
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    h2 {
+        font-size: 1.7rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <a href="index.html">← Volver a Joana's Art</a>
+
+    <h1>Jardín de Joyas</h1>
+
+    <p>Un jardín donde cada flor guarda una historia</p>
+
+</header>
+
+<div class="introduccion">
+
+    <p>
+        Bienvenidos a un jardín muy especial.
+        Un lugar donde las flores nos descubren sus secretos,
+        su belleza y su significado, y donde cada una
+        encuentra su reflejo en una joya.
+    </p>
+
+    <div class="decoracion">❀ ✧ ❀</div>
+
+    <p>
+        Explora cada flor y descubre su historia.
+        Escanea su código QR para acceder directamente
+        a su ficha botánica.
+    </p>
+
+</div>
+
+<main class="jardin">
+
+    <h2>Nuestras flores</h2>
+
+    <p class="subtitulo">
+        Cada flor, un mundo por descubrir
+    </p>
+
+    <div class="flores">
+
+        <article class="flor">
+
+            <div class="simbolo">🌹</div>
+
+            <h3>La rosa</h3>
+
+            <p class="nombre-cientifico">
+                Rosa
+            </p>
+
+            <p>
+                Una flor universalmente admirada,
+                símbolo de amor, belleza y pasión.
+            </p>
+
+            <a href="flores/rosa.html">
+                Descubrir su historia
+            </a>
+
+            <div class="qr">
+
+                <small>QR individual de la rosa</small>
+
+                <img
+                    data-flor="flores/rosa.html"
+                    alt="Código QR de la rosa"
+                >
+
+                <small>Escanea para visitar su ficha</small>
+
+            </div>
+
+        </article>
+
+        <article class="flor">
+
+            <div class="simbolo">🌸</div>
+
+            <h3>La flor del cerezo</h3>
+
+            <p class="nombre-cientifico">
+                Prunus
+            </p>
+
+            <p>
+                Delicadeza, renovación y belleza efímera.
+                Una flor que anuncia la primavera.
+            </p>
+
+            <a href="flores/cerezo.html">
+                Descubrir su historia
+            </a>
+
+            <div class="qr">
+
+                <small>QR individual del cerezo</small>
+
+                <img
+                    data-flor="flores/cerezo.html"
+                    alt="Código QR de la flor del cerezo"
+                >
+
+                <small>Escanea para visitar su ficha</small>
+
+            </div>
+
+        </article>
+
+        <article class="flor">
+
+            <div class="simbolo">🌼</div>
+
+            <h3>La margarita</h3>
+
+            <p class="nombre-cientifico">
+                Bellis perennis
+            </p>
+
+            <p>
+                Sencillez, inocencia y alegría.
+                Una pequeña maravilla de la naturaleza.
+            </p>
+
+            <a href="flores/margarita.html">
+                Descubrir su historia
+            </a>
+
+            <div class="qr">
+
+                <small>QR individual de la margarita</small>
+
+                <img
+                    data-flor="flores/margarita.html"
+                    alt="Código QR de la margarita"
+                >
+
+                <small>Escanea para visitar su ficha</small>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</main>
+
+<section class="qr-general">
+
+    <h2>El jardín completo</h2>
+
+    <p>
+        ¿Quieres compartir nuestro universo?
+        Este código QR te llevará directamente
+        a la portada de Joana's Art.
+    </p>
+
+    <img
+        id="qr-portada"
+        alt="Código QR general de Joana's Art"
+    >
+
+    <p>
+        <small>QR general de nuestra página principal</small>
+    </p>
+
+</section>
+
+<footer>
+
+    <p>Joana's Art · Jardín de Joyas</p>
+
+    <p>
+        <a href="index.html">Volver a la página principal</a>
+    </p>
+
+    <p>Arte, flores y pequeñas historias.</p>
+
+</footer>
+
+<script>
+function crearQR(elemento, direccion) {
+    const urlQR =
+        "https://api.qrserver.com/v1/create-qr-code/?size=300x300&data="
+        + encodeURIComponent(direccion);
+
+    elemento.src = urlQR;
+}
+
+const portada = new URL("index.html", window.location.href);
+
+crearQR(
+    document.getElementById("qr-portada"),
+    portada.href
+);
+
+document.querySelectorAll("[data-flor]").forEach(function(imagen) {
+
+    const destino = new URL(
+        imagen.dataset.flor,
+        window.location.href
+    );
+
+    crearQR(imagen, destino.href);
+
+});
+</script>
+
+</body>
+</html>
