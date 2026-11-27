@@ -4,189 +4,315 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Crisantemo | Joana's Art</title>
+<meta name="theme-color" content="#faf6f1">
+<title>Crisantemo | Jardín de Joyas — Joana's Art</title>
+
 <style>
 :root {
-  --crema: #faf6f1;
+  --fondo: #faf6f1;
+  --crema: #f1e5dc;
   --rosa: #d9b8b8;
-  --rosa-oscuro: #b98589;
-  --dorado: #b89a69;
-  --texto: #554746;
+  --rosa-oscuro: #9b6f73;
+  --dorado: #b69a63;
+  --texto: #514542;
+  --blanco: #fffdfb;
 }
+
 * { box-sizing: border-box; }
+
 body {
   margin: 0;
-  background: var(--crema);
   color: var(--texto);
-  font-family: Georgia, serif;
+  background: var(--fondo);
+  font-family: Georgia, "Times New Roman", serif;
   line-height: 1.7;
 }
+
 header {
+  padding: 28px 18px 18px;
   text-align: center;
-  padding: 35px 20px 20px;
+  background: linear-gradient(180deg, var(--crema), var(--fondo));
+  border-bottom: 1px solid rgba(182,154,99,.35);
 }
-.logo {
+
+.marca {
+  margin: 0;
   color: var(--rosa-oscuro);
-  font-size: 30px;
+  font-size: clamp(1.7rem, 5vw, 2.5rem);
+  letter-spacing: .04em;
   font-style: italic;
 }
-header p {
+
+.submarca {
+  margin: 2px 0 0;
   color: var(--dorado);
-  letter-spacing: 3px;
-  font-size: 11px;
+  letter-spacing: .2em;
   text-transform: uppercase;
+  font-size: .72rem;
 }
+
 main {
-  max-width: 900px;
-  margin: auto;
-  padding: 15px 22px 50px;
+  width: min(900px, calc(100% - 32px));
+  margin: 34px auto 54px;
 }
-.hero { text-align: center; }
-.hero img {
-  width: 100%;
-  max-height: 440px;
-  object-fit: cover;
-  border-radius: 5px;
+
+.ficha {
+  padding: clamp(22px, 5vw, 44px);
+  background: var(--blanco);
+  border: 1px solid rgba(182,154,99,.38);
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(90,65,55,.07);
 }
-h1 {
-  font-size: 42px;
-  font-weight: normal;
-  color: var(--rosa-oscuro);
-  margin: 20px 0 0;
-}
-.subtitle {
+
+.eyebrow {
+  margin: 0 0 8px;
   color: var(--dorado);
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-size: .72rem;
+}
+
+h1 {
+  margin: 0;
+  color: var(--rosa-oscuro);
+  text-align: center;
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+.cientifico {
+  margin: 8px 0 26px;
+  text-align: center;
+  color: #887a72;
   font-style: italic;
 }
-section {
-  background: white;
-  padding: 25px;
-  margin-top: 24px;
-  border: 1px solid #eee3dc;
-  border-radius: 5px;
+
+.foto {
+  min-height: 210px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 30px;
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px dashed rgba(182,154,99,.65);
+  background: linear-gradient(135deg, #f8eee9, #fbf8f3);
+  color: var(--rosa-oscuro);
+  text-align: center;
 }
+
+.foto span { max-width: 430px; }
+
 h2 {
+  margin: 28px 0 8px;
+  color: var(--rosa-oscuro);
+  font-size: 1.35rem;
+  font-weight: normal;
+  border-bottom: 1px solid rgba(182,154,99,.35);
+  padding-bottom: 5px;
+}
+
+p { margin: 8px 0 14px; }
+
+.datos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.dato {
+  padding: 14px 16px;
+  background: #fbf6f2;
+  border-left: 3px solid var(--dorado);
+  border-radius: 8px;
+}
+
+.dato strong {
+  display: block;
   color: var(--rosa-oscuro);
   font-weight: normal;
-  font-size: 23px;
-  margin-top: 0;
+  font-size: .9rem;
 }
-.botanical {
-  font-style: italic;
-  color: #947a75;
-}
-.jewel {
-  text-align: center;
-  border: 1px dashed var(--rosa);
-  padding: 25px;
-  background: #fdf9f7;
-}
+
 .qr {
+  margin: 34px auto 8px;
   text-align: center;
-  margin: 35px auto;
 }
-.qr img {
-  width: 150px;
-  height: 150px;
-}
-a { color: var(--rosa-oscuro); }
-.back {
+
+#qrcode {
   display: inline-block;
+  padding: 12px;
+  background: white;
+  border: 1px solid rgba(182,154,99,.45);
+  border-radius: 12px;
+  min-width: 150px;
+  min-height: 150px;
+}
+
+#qrcode img, #qrcode canvas {
+  display: block;
+  margin: auto;
+}
+
+.qr p {
+  color: #887a72;
+  font-size: .9rem;
+}
+
+.volver {
+  display: inline-block;
+  margin: 26px auto 0;
+  padding: 11px 22px;
+  color: white;
+  background: var(--rosa-oscuro);
+  border-radius: 30px;
   text-decoration: none;
-  border: 1px solid var(--dorado);
-  padding: 9px 22px;
-  margin-top: 20px;
+  transition: background .2s ease;
 }
+
+.volver:hover { background: #80585d; }
+
+.centrado { text-align: center; }
+
 footer {
+  padding: 18px;
   text-align: center;
-  padding: 25px;
-  color: #9c8580;
-  font-size: 13px;
-}
-@media(max-width:600px) {
-  h1 { font-size: 34px; }
-  section { padding: 20px; }
+  color: #8d7b73;
+  font-size: .85rem;
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">Joana's Art</div>
-  <p>Jardín de Joyas</p>
+  <p class="marca">Joana's Art</p>
+  <p class="submarca">Jardín de Joyas</p>
 </header>
 
 <main>
-  <div class="hero">
-    <img
-      src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1400&q=85"
-      alt="Crisantemos en flor">
-    <h1>Crisantemo</h1>
-    <div class="subtitle">La flor de la alegría y la longevidad</div>
-  </div>
+<article class="ficha">
 
-  <section>
-    <h2>Su identidad botánica</h2>
-    <p><strong>Nombre científico:</strong>
-      <span class="botanical">Chrysanthemum</span> spp.</p>
-    <p><strong>Familia:</strong> Asteraceae.</p>
-    <p><strong>Origen:</strong> Asia oriental, especialmente China y Japón.</p>
-    <p>El crisantemo es una planta ornamental muy apreciada por la variedad de formas, tamaños y colores de sus flores. Sus pétalos pueden disponerse en delicadas capas, creando composiciones de gran belleza.</p>
-  </section>
+<p class="eyebrow">Colección botánica</p>
 
-  <section>
-    <h2>Un secreto de la naturaleza</h2>
-    <p>Lo que contemplamos como una única flor es, en realidad, una inflorescencia formada por numerosas flores diminutas agrupadas en un mismo receptáculo.</p>
-    <p>Podemos encontrar crisantemos blancos, amarillos, rosas, rojos, violetas y anaranjados, con formas que van desde las más sencillas hasta las más exuberantes.</p>
-  </section>
+<h1>Crisantemo</h1>
+<p class="cientifico">Chrysanthemum</p>
 
-  <section>
-    <h2>Cuidados y floración</h2>
-    <p>☀️ <strong>Luz:</strong> necesita buena iluminación y agradece el sol suave.</p>
-    <p>💧 <strong>Riego:</strong> regular, manteniendo el sustrato ligeramente húmedo y evitando encharcamientos.</p>
-    <p>🌿 <strong>Suelo:</strong> fértil, aireado y con buen drenaje.</p>
-    <p>🌸 <strong>Floración:</strong> generalmente en otoño, aunque depende de la variedad y de las condiciones de cultivo.</p>
-  </section>
+<div class="foto" role="img" aria-label="Espacio reservado para la fotografía del crisantemo">
+<span>
+Una explosión de pétalos que transforma cada flor en una pequeña obra de arte.<br>
+<em>Espacio reservado para la fotografía de la flor y su joya.</em>
+</span>
+</div>
 
-  <section>
-    <h2>Curiosidades</h2>
-    <p>En Japón, el crisantemo es un símbolo de gran importancia cultural y está asociado a la familia imperial.</p>
-    <p>También es una de las flores ornamentales más populares del mundo gracias a su extraordinaria diversidad y a su prolongada floración.</p>
-  </section>
+<p>
+El crisantemo es una de las flores ornamentales más apreciadas del mundo.
+Su extraordinaria variedad de formas, tamaños y colores lo convierte
+en una flor llena de personalidad y elegancia.
+</p>
 
-  <section>
-    <h2>Su simbolismo</h2>
-    <p>En diferentes culturas representa la alegría, la felicidad, la longevidad y la nobleza.</p>
-    <p>Su significado puede cambiar según el país y el color de la flor.</p>
-  </section>
+<div class="datos">
 
-  <section class="jewel">
-    <h2>El crisantemo convertido en joya</h2>
-    <p>La naturaleza inspira una creación donde cada detalle refleja la belleza de esta flor.</p>
-    <p><em>Espacio reservado para la fotografía de la joya.</em></p>
-  </section>
+<div class="dato">
+<strong>Nombre científico</strong>
+<em>Chrysanthemum</em>
+</div>
 
-  <div class="qr">
-    <h2>Descubre esta flor</h2>
-    <p>Escanea su código QR para acceder directamente a esta ficha.</p>
-    <img id="qr-flor" alt="Código QR de la ficha de Crisantemo">
-  </div>
+<div class="dato">
+<strong>Familia</strong>
+Asteraceae
+</div>
 
-  <div style="text-align:center">
-    <a class="back" href="../jardin.html">Volver al Jardín de Joyas</a>
-  </div>
+<div class="dato">
+<strong>Origen</strong>
+Asia, especialmente China
+</div>
+
+<div class="dato">
+<strong>Floración</strong>
+Principalmente en otoño, según la variedad
+</div>
+
+</div>
+
+<h2>Una flor de mil formas</h2>
+
+<p>
+Sus pétalos pueden disponerse en delicadas capas, formar pompones
+o desplegarse como pequeñas estrellas. Podemos encontrar crisantemos
+blancos, amarillos, rosas, violetas, rojos y de muchos otros tonos.
+</p>
+
+<p>
+Cada variedad tiene una personalidad diferente, pero todas comparten
+una belleza abundante y muy especial.
+</p>
+
+<h2>Cuidados y cultivo</h2>
+
+<p>
+<strong>Luz:</strong> necesita buena iluminación y agradece el sol suave.
+</p>
+
+<p>
+<strong>Riego:</strong> regular, manteniendo la tierra ligeramente húmeda,
+sin encharcarla.
+</p>
+
+<p>
+<strong>Suelo:</strong> fértil, aireado y con buen drenaje.
+</p>
+
+<p>
+<strong>Floración:</strong> muchas variedades florecen cuando los días
+se acortan y llega el otoño.
+</p>
+
+<h2>Su lugar en el Jardín de Joyas</h2>
+
+<p>
+El crisantemo representa la belleza que se multiplica en cada pétalo.
+Su riqueza de formas y colores nos inspira a crear joyas únicas,
+donde la naturaleza se convierte en arte.
+</p>
+
+<div class="qr">
+<div id="qrcode" aria-label="Código QR de esta ficha"></div>
+<p>Escanea el código para volver a visitar esta ficha botánica.</p>
+</div>
+
+<div class="centrado">
+<a class="volver" href="../jardin.html">
+Volver al Jardín de Joyas
+</a>
+</div>
+
+</article>
 </main>
 
 <footer>
-  Joana's Art · Jardín de Joyas
-  <br>La naturaleza convertida en arte.
+Joana's Art · Jardín de Joyas
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
 <script>
-const direccion = window.location.href;
-document.getElementById("qr-flor").src =
-  "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data="
-  + encodeURIComponent(direccion);
+const qr = document.getElementById("qrcode");
+
+if (window.QRCode && qr) {
+  new QRCode(qr, {
+    text: window.location.href,
+    width: 128,
+    height: 128,
+    colorDark: "#514542",
+    colorLight: "#ffffff",
+    correctLevel: QRCode.CorrectLevel.H
+  });
+} else if (qr) {
+  qr.textContent = "Abre esta página para consultar su enlace.";
+}
 </script>
 
 </body>
