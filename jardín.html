@@ -14,7 +14,7 @@
     --rosa-oscuro: #b98589;
     --dorado: #b89a69;
     --texto: #574840;
-    --blanco: #fff;
+    --blanco: #ffffff;
 }
 
 * {
@@ -32,13 +32,12 @@ body {
 
 header {
     text-align: center;
-    padding: 45px 20px 30px;
+    padding: 35px 20px;
 }
 
 header a {
     color: var(--dorado);
     text-decoration: none;
-    font-size: 0.95rem;
 }
 
 header h1 {
@@ -53,47 +52,77 @@ header p {
     font-style: italic;
 }
 
-.introduccion {
-    max-width: 760px;
-    margin: 20px auto 45px;
-    padding: 0 20px;
-    text-align: center;
+.hero {
+    background:
+        linear-gradient(rgba(65,40,40,.20), rgba(65,40,40,.30)),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1800&q=85");
+    background-size: cover;
+    background-position: center;
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
 }
 
-.introduccion p {
-    font-size: 1.1rem;
+.hero-text {
+    background: rgba(250,246,241,.93);
+    text-align: center;
+    padding: 35px;
+    max-width: 650px;
+}
+
+.hero h2 {
+    color: var(--rosa-oscuro);
+    font-size: 2rem;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-style: italic;
+}
+
+.introduccion {
+    max-width: 760px;
+    margin: 45px auto;
+    padding: 0 20px;
+    text-align: center;
+    font-size: 1.08rem;
 }
 
 .decoracion {
     color: var(--dorado);
-    font-size: 1.7rem;
+    font-size: 1.6rem;
     margin: 20px 0;
-}
-
-h2 {
-    color: var(--rosa-oscuro);
-    font-size: 2rem;
-    font-weight: normal;
     text-align: center;
-    margin-bottom: 12px;
-}
-
-.subtitulo {
-    text-align: center;
-    color: var(--dorado);
-    font-style: italic;
-    margin-bottom: 35px;
 }
 
 .jardin {
-    max-width: 1100px;
+    max-width: 1150px;
     margin: auto;
-    padding: 0 20px 65px;
+    padding: 15px 20px 65px;
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.titulo-seccion h2 {
+    color: var(--rosa-oscuro);
+    font-size: 2rem;
+    font-weight: normal;
+}
+
+.titulo-seccion p {
+    color: var(--dorado);
+    font-style: italic;
 }
 
 .flores {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
     gap: 25px;
 }
 
@@ -101,36 +130,30 @@ h2 {
     background: var(--blanco);
     border: 1px solid #eadbd2;
     border-radius: 6px;
-    padding: 28px 20px;
+    padding: 25px 20px;
     text-align: center;
 }
 
 .flor .simbolo {
-    font-size: 3.2rem;
+    font-size: 2.8rem;
     margin-bottom: 10px;
 }
 
 .flor h3 {
     color: var(--rosa-oscuro);
+    font-size: 1.45rem;
     font-weight: normal;
-    font-size: 1.55rem;
-    margin-bottom: 5px;
-}
-
-.nombre-cientifico {
-    color: var(--dorado);
-    font-style: italic;
-    font-size: 0.9rem;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 .flor p {
-    font-size: 0.98rem;
-    margin-bottom: 15px;
+    font-size: .96rem;
+    min-height: 75px;
 }
 
 .flor a {
     display: inline-block;
+    margin-top: 12px;
     color: var(--rosa-oscuro);
     text-decoration: none;
     border-bottom: 1px solid var(--dorado);
@@ -138,9 +161,9 @@ h2 {
 }
 
 .qr {
-    margin-top: 20px;
-    padding-top: 18px;
     border-top: 1px solid #eee2da;
+    margin-top: 20px;
+    padding-top: 15px;
 }
 
 .qr img {
@@ -160,18 +183,19 @@ h2 {
     padding: 35px 20px;
     background: var(--crema);
     text-align: center;
-    border-radius: 6px;
-}
-
-.qr-general img {
-    width: 150px;
-    height: 150px;
-    display: block;
-    margin: 20px auto;
 }
 
 .qr-general h2 {
-    font-size: 1.7rem;
+    color: var(--rosa-oscuro);
+    font-size: 1.8rem;
+    font-weight: normal;
+}
+
+.qr-general img {
+    width: 155px;
+    height: 155px;
+    display: block;
+    margin: 20px auto;
 }
 
 footer {
@@ -185,13 +209,13 @@ footer a {
     text-decoration: none;
 }
 
-@media (max-width: 600px) {
+@media(max-width:600px) {
     header h1 {
         font-size: 2.2rem;
     }
 
-    h2 {
-        font-size: 1.7rem;
+    .hero h2 {
+        font-size: 1.65rem;
     }
 }
 </style>
@@ -200,144 +224,175 @@ footer a {
 <body>
 
 <header>
-
     <a href="index.html">← Volver a Joana's Art</a>
-
     <h1>Jardín de Joyas</h1>
-
     <p>Un jardín donde cada flor guarda una historia</p>
-
 </header>
+
+<div class="hero">
+    <div class="hero-text">
+        <h2>La naturaleza hecha arte</h2>
+        <p>
+            Nueve flores, nueve historias y un universo
+            de inspiración para nuestras joyas.
+        </p>
+        <div class="decoracion">❀ ✧ ❀</div>
+    </div>
+</div>
 
 <div class="introduccion">
 
     <p>
-        Bienvenidos a un jardín muy especial.
-        Un lugar donde las flores nos descubren sus secretos,
-        su belleza y su significado, y donde cada una
-        encuentra su reflejo en una joya.
+        Bienvenidos a nuestro jardín especial.
+        Aquí cada flor tiene su propia personalidad,
+        sus secretos botánicos, sus curiosidades
+        y un significado que merece ser descubierto.
     </p>
 
     <div class="decoracion">❀ ✧ ❀</div>
 
     <p>
-        Explora cada flor y descubre su historia.
-        Escanea su código QR para acceder directamente
-        a su ficha botánica.
+        Entra en cada ficha para conocer su historia
+        y descubrir la joya inspirada en su belleza.
+        También podrás acceder a cada flor escaneando
+        su código QR individual.
     </p>
 
 </div>
 
 <main class="jardin">
 
-    <h2>Nuestras flores</h2>
-
-    <p class="subtitulo">
-        Cada flor, un mundo por descubrir
-    </p>
+    <div class="titulo-seccion">
+        <h2>Nuestras flores</h2>
+        <p>Un pequeño universo por descubrir</p>
+    </div>
 
     <div class="flores">
 
         <article class="flor">
-
             <div class="simbolo">🌹</div>
-
-            <h3>La rosa</h3>
-
-            <p class="nombre-cientifico">
-                Rosa
-            </p>
-
+            <h3>Rosa</h3>
             <p>
-                Una flor universalmente admirada,
-                símbolo de amor, belleza y pasión.
+                Amor, belleza y pasión.
+                Una flor llena de historia y simbolismo.
             </p>
-
-            <a href="flores/rosa.html">
-                Descubrir su historia
-            </a>
-
+            <a href="flores/rosa.html">Descubrir la rosa</a>
             <div class="qr">
-
                 <small>QR individual de la rosa</small>
-
-                <img
-                    data-flor="flores/rosa.html"
-                    alt="Código QR de la rosa"
-                >
-
-                <small>Escanea para visitar su ficha</small>
-
+                <img data-flor="flores/rosa.html" alt="QR de la rosa">
             </div>
-
         </article>
 
         <article class="flor">
+            <div class="simbolo">🌺</div>
+            <h3>Lantana</h3>
+            <p>
+                Una explosión de color en pequeñas flores
+                que parecen cambiar de tonalidad.
+            </p>
+            <a href="flores/lantana.html">Descubrir la lantana</a>
+            <div class="qr">
+                <small>QR individual de la lantana</small>
+                <img data-flor="flores/lantana.html" alt="QR de la lantana">
+            </div>
+        </article>
 
+        <article class="flor">
             <div class="simbolo">🌸</div>
-
-            <h3>La flor del cerezo</h3>
-
-            <p class="nombre-cientifico">
-                Prunus
-            </p>
-
+            <h3>Flor de Don Diego</h3>
             <p>
-                Delicadeza, renovación y belleza efímera.
-                Una flor que anuncia la primavera.
+                Una flor sorprendente que abre sus colores
+                al caer la tarde.
             </p>
-
-            <a href="flores/cerezo.html">
-                Descubrir su historia
-            </a>
-
+            <a href="flores/don-diego.html">Descubrir Don Diego</a>
             <div class="qr">
-
-                <small>QR individual del cerezo</small>
-
-                <img
-                    data-flor="flores/cerezo.html"
-                    alt="Código QR de la flor del cerezo"
-                >
-
-                <small>Escanea para visitar su ficha</small>
-
+                <small>QR individual de Don Diego</small>
+                <img data-flor="flores/don-diego.html" alt="QR de Don Diego">
             </div>
-
         </article>
 
         <article class="flor">
-
-            <div class="simbolo">🌼</div>
-
-            <h3>La margarita</h3>
-
-            <p class="nombre-cientifico">
-                Bellis perennis
-            </p>
-
+            <div class="simbolo">🌺</div>
+            <h3>Buganvilla</h3>
             <p>
-                Sencillez, inocencia y alegría.
-                Una pequeña maravilla de la naturaleza.
+                Color y vitalidad en una planta trepadora
+                de belleza inconfundible.
             </p>
-
-            <a href="flores/margarita.html">
-                Descubrir su historia
-            </a>
-
+            <a href="flores/buganvilla.html">Descubrir la buganvilla</a>
             <div class="qr">
-
-                <small>QR individual de la margarita</small>
-
-                <img
-                    data-flor="flores/margarita.html"
-                    alt="Código QR de la margarita"
-                >
-
-                <small>Escanea para visitar su ficha</small>
-
+                <small>QR individual de la buganvilla</small>
+                <img data-flor="flores/buganvilla.html" alt="QR de la buganvilla">
             </div>
+        </article>
 
+        <article class="flor">
+            <div class="simbolo">🌼</div>
+            <h3>Crisantemo</h3>
+            <p>
+                Una flor de formas extraordinarias,
+                asociada a la alegría y la longevidad.
+            </p>
+            <a href="flores/crisantemo.html">Descubrir el crisantemo</a>
+            <div class="qr">
+                <small>QR individual del crisantemo</small>
+                <img data-flor="flores/crisantemo.html" alt="QR del crisantemo">
+            </div>
+        </article>
+
+        <article class="flor">
+            <div class="simbolo">💙</div>
+            <h3>Jazmín azul</h3>
+            <p>
+                Una flor de tonalidad delicada
+                que aporta un encanto muy especial.
+            </p>
+            <a href="flores/jazmin-azul.html">Descubrir el jazmín azul</a>
+            <div class="qr">
+                <small>QR individual del jazmín azul</small>
+                <img data-flor="flores/jazmin-azul.html" alt="QR del jazmín azul">
+            </div>
+        </article>
+
+        <article class="flor">
+            <div class="simbolo">🌸</div>
+            <h3>Kalanchoe</h3>
+            <p>
+                Una planta de flores pequeñas y abundantes,
+                conocida por su resistencia.
+            </p>
+            <a href="flores/kalanchoe.html">Descubrir el kalanchoe</a>
+            <div class="qr">
+                <small>QR individual del kalanchoe</small>
+                <img data-flor="flores/kalanchoe.html" alt="QR del kalanchoe">
+            </div>
+        </article>
+
+        <article class="flor">
+            <div class="simbolo">🌸</div>
+            <h3>Vinca de Madagascar</h3>
+            <p>
+                Una flor delicada y resistente,
+                de colores luminosos y elegantes.
+            </p>
+            <a href="flores/vinca-madagascar.html">Descubrir la vinca</a>
+            <div class="qr">
+                <small>QR individual de la vinca</small>
+                <img data-flor="flores/vinca-madagascar.html" alt="QR de la vinca">
+            </div>
+        </article>
+
+        <article class="flor">
+            <div class="simbolo">🌷</div>
+            <h3>Flor de adelfa</h3>
+            <p>
+                Una flor de gran belleza ornamental,
+                con una presencia muy característica.
+            </p>
+            <a href="flores/adelfa.html">Descubrir la adelfa</a>
+            <div class="qr">
+                <small>QR individual de la adelfa</small>
+                <img data-flor="flores/adelfa.html" alt="QR de la adelfa">
+            </div>
         </article>
 
     </div>
@@ -346,44 +401,33 @@ footer a {
 
 <section class="qr-general">
 
-    <h2>El jardín completo</h2>
+    <h2>Comparte nuestro jardín</h2>
 
     <p>
-        ¿Quieres compartir nuestro universo?
         Este código QR te llevará directamente
-        a la portada de Joana's Art.
+        a la página principal de Joana's Art.
     </p>
 
-    <img
-        id="qr-portada"
-        alt="Código QR general de Joana's Art"
-    >
+    <img id="qr-portada" alt="QR general de Joana's Art">
 
     <p>
-        <small>QR general de nuestra página principal</small>
+        <small>Código QR general de nuestra web</small>
     </p>
 
 </section>
 
 <footer>
-
     <p>Joana's Art · Jardín de Joyas</p>
-
-    <p>
-        <a href="index.html">Volver a la página principal</a>
-    </p>
-
-    <p>Arte, flores y pequeñas historias.</p>
-
+    <p>Flores, arte y pequeñas historias.</p>
+    <p><a href="index.html">Volver a la página principal</a></p>
 </footer>
 
 <script>
-function crearQR(elemento, direccion) {
-    const urlQR =
-        "https://api.qrserver.com/v1/create-qr-code/?size=300x300&data="
-        + encodeURIComponent(direccion);
+function crearQR(imagen, direccion) {
+    const servicio =
+        "https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=";
 
-    elemento.src = urlQR;
+    imagen.src = servicio + encodeURIComponent(direccion);
 }
 
 const portada = new URL("index.html", window.location.href);
