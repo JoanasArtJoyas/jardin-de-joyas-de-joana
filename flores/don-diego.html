@@ -90,19 +90,22 @@ h1 {
 }
 
 .foto {
-  min-height: 210px;
-  display: grid;
-  place-items: center;
   margin: 0 auto 30px;
-  padding: 24px;
+  overflow: hidden;
   border-radius: 16px;
-  border: 1px dashed rgba(182,154,99,.65);
-  background: linear-gradient(135deg, #f8eee9, #fbf8f3);
-  color: var(--rosa-oscuro);
-  text-align: center;
+  border: 1px solid rgba(182,154,99,.35);
+  background: #f8eee9;
+  box-shadow: 0 8px 22px rgba(90,65,55,.08);
 }
 
-.foto span { max-width: 430px; }
+.foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 620px;
+  object-fit: contain;
+  margin: 0 auto;
+}
 
 h2 {
   margin: 28px 0 8px;
@@ -200,11 +203,10 @@ footer {
 <h1>Flor de Don Diego</h1>
 <p class="cientifico">Mirabilis jalapa</p>
 
-<div class="foto" role="img" aria-label="Espacio reservado para la fotografía de la Flor de Don Diego">
-<span>
-La belleza del jardín también se descubre al caer la tarde.<br>
-<em>Espacio reservado para la fotografía de la flor y su joya.</em>
-</span>
+<div class="foto">
+  <img
+    src="5558721-miracle-flower-3601101_1920.jpg"
+    alt="Flor de Don Diego, Mirabilis jalapa">
 </div>
 
 <p>
