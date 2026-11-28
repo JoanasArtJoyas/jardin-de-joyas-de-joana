@@ -90,19 +90,22 @@ h1 {
 }
 
 .foto {
-  min-height: 210px;
-  display: grid;
-  place-items: center;
   margin: 0 auto 30px;
-  padding: 24px;
+  overflow: hidden;
   border-radius: 16px;
-  border: 1px dashed rgba(182,154,99,.65);
-  background: linear-gradient(135deg, #f8eee9, #fbf8f3);
-  color: var(--rosa-oscuro);
-  text-align: center;
+  border: 1px solid rgba(182,154,99,.45);
+  background: #fbf8f3;
+  box-shadow: 0 8px 24px rgba(90,65,55,.10);
 }
 
-.foto span { max-width: 430px; }
+.foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 620px;
+  object-fit: contain;
+  margin: 0 auto;
+}
 
 h2 {
   margin: 28px 0 8px;
@@ -200,11 +203,10 @@ footer {
 <h1>Crisantemo</h1>
 <p class="cientifico">Chrysanthemum</p>
 
-<div class="foto" role="img" aria-label="Espacio reservado para la fotografía del crisantemo">
-<span>
-Una explosión de pétalos que transforma cada flor en una pequeña obra de arte.<br>
-<em>Espacio reservado para la fotografía de la flor y su joya.</em>
-</span>
+<div class="foto">
+  <img
+    src="https://joanasartjoyas.github.io/jardin-de-joyas-de-joana/flores/niki_emmert-chrysanthemum-7707028_1920.jpg"
+    alt="Crisantemo de delicados pétalos">
 </div>
 
 <p>
