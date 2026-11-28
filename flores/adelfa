@@ -91,19 +91,19 @@ h1 {
 }
 
 .foto {
-  min-height: 210px;
-  display: grid;
-  place-items: center;
   margin: 0 auto 30px;
-  padding: 24px;
-  border-radius: 16px;
-  border: 1px dashed rgba(189,125,131,.65);
-  background: linear-gradient(135deg, #f8eeee, #fbf8f3);
-  color: var(--coral);
   text-align: center;
 }
 
-.foto span { max-width: 430px; }
+.foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 650px;
+  object-fit: contain;
+  border-radius: 16px;
+  margin: 0 auto;
+}
 
 h2 {
   margin: 28px 0 8px;
@@ -201,11 +201,9 @@ footer {
 <h1>Adelfa</h1>
 <p class="cientifico">Nerium oleander</p>
 
-<div class="foto" role="img" aria-label="Espacio reservado para la fotografía de la adelfa">
-<span>
-Flores elegantes que iluminan los paisajes mediterráneos.<br>
-<em>Espacio reservado para la fotografía de la flor y su joya.</em>
-</span>
+<div class="foto">
+  <img src="../flores/engin_akyurt-flower-4500854_1920.jpg"
+       alt="Flor de adelfa">
 </div>
 
 <p>
