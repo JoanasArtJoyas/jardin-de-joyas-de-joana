@@ -9,181 +9,216 @@
 
 <style>
 :root {
-  --fondo: #faf6f1;
-  --crema: #f1e5dc;
-  --rosa: #d9b8b8;
-  --rosa-oscuro: #9b6f73;
-  --dorado: #b69a63;
-  --texto: #514542;
-  --blanco: #fffdfb;
+  --fondo:#faf6f1;
+  --crema:#f1e5dc;
+  --rosa:#d9b8b8;
+  --rosa-oscuro:#b98589;
+  --dorado:#b69a63;
+  --texto:#514542;
+  --blanco:#fffdfb;
 }
 
-* { box-sizing: border-box; }
+* { box-sizing:border-box; }
 
 body {
-  margin: 0;
-  color: var(--texto);
-  background: var(--fondo);
-  font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.7;
+  margin:0;
+  color:var(--texto);
+  background:var(--fondo);
+  font-family:Georgia,"Times New Roman",serif;
+  line-height:1.7;
 }
 
 header {
-  padding: 28px 18px 18px;
-  text-align: center;
-  background: linear-gradient(180deg, var(--crema), var(--fondo));
-  border-bottom: 1px solid rgba(182,154,99,.35);
+  padding:28px 18px 18px;
+  text-align:center;
+  background:linear-gradient(180deg,var(--crema),var(--fondo));
+  border-bottom:1px solid rgba(182,154,99,.35);
 }
 
 .marca {
-  margin: 0;
-  color: var(--rosa-oscuro);
-  font-size: clamp(1.7rem, 5vw, 2.5rem);
-  letter-spacing: .04em;
-  font-style: italic;
+  margin:0;
+  color:var(--rosa-oscuro);
+  font-size:clamp(1.7rem,5vw,2.5rem);
+  letter-spacing:.04em;
+  font-style:italic;
 }
 
 .submarca {
-  margin: 2px 0 0;
-  color: var(--dorado);
-  letter-spacing: .2em;
-  text-transform: uppercase;
-  font-size: .72rem;
+  margin:2px 0 0;
+  color:var(--dorado);
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  font-size:.72rem;
 }
 
 main {
-  width: min(900px, calc(100% - 32px));
-  margin: 34px auto 54px;
+  width:min(900px,calc(100% - 32px));
+  margin:34px auto 54px;
 }
 
 .ficha {
-  padding: clamp(22px, 5vw, 44px);
-  background: var(--blanco);
-  border: 1px solid rgba(182,154,99,.38);
-  border-radius: 20px;
-  box-shadow: 0 12px 35px rgba(90,65,55,.07);
+  padding:clamp(22px,5vw,44px);
+  background:var(--blanco);
+  border:1px solid rgba(182,154,99,.38);
+  border-radius:20px;
+  box-shadow:0 12px 35px rgba(90,65,55,.07);
 }
 
 .eyebrow {
-  margin: 0 0 8px;
-  color: var(--dorado);
-  text-align: center;
-  text-transform: uppercase;
-  letter-spacing: .18em;
-  font-size: .72rem;
+  margin:0 0 8px;
+  color:var(--dorado);
+  text-align:center;
+  text-transform:uppercase;
+  letter-spacing:.18em;
+  font-size:.72rem;
 }
 
 h1 {
-  margin: 0;
-  color: var(--rosa-oscuro);
-  text-align: center;
-  font-size: clamp(2rem, 6vw, 3.2rem);
-  font-weight: normal;
-  line-height: 1.2;
+  margin:0;
+  color:var(--rosa-oscuro);
+  text-align:center;
+  font-size:clamp(2rem,6vw,3.2rem);
+  font-weight:normal;
+  line-height:1.2;
 }
 
 .cientifico {
-  margin: 8px 0 26px;
-  text-align: center;
-  color: #887a72;
-  font-style: italic;
+  margin:8px 0 26px;
+  text-align:center;
+  color:#887a72;
+  font-style:italic;
 }
 
 .foto {
-  margin: 0 auto 30px;
-  overflow: hidden;
-  border-radius: 16px;
-  border: 1px solid rgba(182,154,99,.45);
-  background: #fbf8f3;
-  box-shadow: 0 8px 24px rgba(90,65,55,.10);
+  margin:0 auto 30px;
+  overflow:hidden;
+  border-radius:16px;
+  background:#f5e9e7;
+  box-shadow:0 8px 24px rgba(90,65,55,.10);
 }
 
 .foto img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 620px;
-  object-fit: contain;
-  margin: 0 auto;
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:520px;
+  object-fit:cover;
 }
 
 h2 {
-  margin: 28px 0 8px;
-  color: var(--rosa-oscuro);
-  font-size: 1.35rem;
-  font-weight: normal;
-  border-bottom: 1px solid rgba(182,154,99,.35);
-  padding-bottom: 5px;
+  margin:28px 0 8px;
+  color:var(--rosa-oscuro);
+  font-size:1.35rem;
+  font-weight:normal;
+  border-bottom:1px solid rgba(182,154,99,.35);
+  padding-bottom:5px;
 }
 
-p { margin: 8px 0 14px; }
+p { margin:8px 0 14px; }
 
 .datos {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-  gap: 12px;
-  margin: 22px 0;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:12px;
+  margin:22px 0;
 }
 
 .dato {
-  padding: 14px 16px;
-  background: #fbf6f2;
-  border-left: 3px solid var(--dorado);
-  border-radius: 8px;
+  padding:14px 16px;
+  background:#f7f0ed;
+  border-left:3px solid var(--rosa-oscuro);
+  border-radius:8px;
 }
 
 .dato strong {
-  display: block;
-  color: var(--rosa-oscuro);
-  font-weight: normal;
-  font-size: .9rem;
+  display:block;
+  color:var(--rosa-oscuro);
+  font-weight:normal;
+  font-size:.9rem;
+}
+
+ul {
+  padding-left:25px;
+}
+
+li { margin-bottom:10px; }
+
+.significado {
+  margin-top:25px;
+  padding:25px;
+  background:#f7efec;
+  border-radius:12px;
+  text-align:center;
+}
+
+.significado p {
+  font-style:italic;
+  font-size:1.05rem;
+}
+
+.joya {
+  margin-top:20px;
+  padding:25px;
+  background:#fffaf7;
+  border:1px solid rgba(182,154,99,.35);
+  border-radius:12px;
+  text-align:center;
+}
+
+.decoracion {
+  color:var(--dorado);
+  text-align:center;
+  font-size:1.5rem;
+  margin:15px;
 }
 
 .qr {
-  margin: 34px auto 8px;
-  text-align: center;
+  margin:34px auto 8px;
+  text-align:center;
 }
 
 #qrcode {
-  display: inline-block;
-  padding: 12px;
-  background: white;
-  border: 1px solid rgba(182,154,99,.45);
-  border-radius: 12px;
-  min-width: 150px;
-  min-height: 150px;
+  display:inline-block;
+  padding:12px;
+  background:white;
+  border:1px solid rgba(182,154,99,.45);
+  border-radius:12px;
+  min-width:150px;
+  min-height:150px;
 }
 
-#qrcode img, #qrcode canvas {
-  display: block;
-  margin: auto;
+#qrcode img,#qrcode canvas {
+  display:block;
+  margin:auto;
 }
 
 .qr p {
-  color: #887a72;
-  font-size: .9rem;
+  color:#887a72;
+  font-size:.9rem;
 }
 
 .volver {
-  display: inline-block;
-  margin: 26px auto 0;
-  padding: 11px 22px;
-  color: white;
-  background: var(--rosa-oscuro);
-  border-radius: 30px;
-  text-decoration: none;
-  transition: background .2s ease;
+  display:inline-block;
+  margin:26px auto 0;
+  padding:11px 22px;
+  color:white;
+  background:var(--rosa-oscuro);
+  border-radius:30px;
+  text-decoration:none;
+  transition:background .2s ease;
 }
 
-.volver:hover { background: #80585d; }
+.volver:hover {
+  background:#98676c;
+}
 
-.centrado { text-align: center; }
+.centrado { text-align:center; }
 
 footer {
-  padding: 18px;
-  text-align: center;
-  color: #8d7b73;
-  font-size: .85rem;
+  padding:18px;
+  text-align:center;
+  color:#8d7b73;
+  font-size:.85rem;
 }
 </style>
 </head>
@@ -200,102 +235,139 @@ footer {
 
 <p class="eyebrow">Colección botánica</p>
 
-<h1>Crisantemo</h1>
+<h1>El Crisantemo</h1>
+
 <p class="cientifico">Chrysanthemum</p>
 
 <div class="foto">
   <img
     src="https://joanasartjoyas.github.io/jardin-de-joyas-de-joana/flores/niki_emmert-chrysanthemum-7707028_1920.jpg"
-    alt="Crisantemo de delicados pétalos">
+    alt="Crisantemo, una flor de abundantes pétalos">
 </div>
 
 <p>
-El crisantemo es una de las flores ornamentales más apreciadas del mundo.
-Su extraordinaria variedad de formas, tamaños y colores lo convierte
-en una flor llena de personalidad y elegancia.
+El crisantemo es una de las flores ornamentales más
+apreciadas del mundo. Su extraordinaria variedad
+de formas, tamaños y colores lo convierte en una
+flor llena de personalidad, elegancia y belleza.
+</p>
+
+<h2>Su identidad botánica</h2>
+
+<p>
+El crisantemo pertenece al género <em>Chrysanthemum</em>,
+dentro de la familia de las asteráceas. Es originario
+principalmente de Asia y cuenta con numerosas especies
+y variedades cultivadas en todo el mundo.
 </p>
 
 <div class="datos">
-
-<div class="dato">
-<strong>Nombre científico</strong>
-<em>Chrysanthemum</em>
+  <div class="dato">
+    <strong>Nombre científico</strong>
+    <em>Chrysanthemum</em>
+  </div>
+  <div class="dato">
+    <strong>Familia</strong>
+    Asteraceae
+  </div>
+  <div class="dato">
+    <strong>Origen</strong>
+    Asia, especialmente China
+  </div>
+  <div class="dato">
+    <strong>Tipo de planta</strong>
+    Herbácea ornamental
+  </div>
+  <div class="dato">
+    <strong>Floración</strong>
+    Principalmente en otoño, según la variedad
+  </div>
 </div>
 
-<div class="dato">
-<strong>Familia</strong>
-Asteraceae
+<h2>Curiosidades que quizá no conocías</h2>
+
+<ul>
+  <li>Existen crisantemos con pétalos sencillos, dobles, curvados y en forma de pompones.</li>
+  <li>Sus flores pueden presentar una enorme variedad de colores, desde el blanco y amarillo hasta el rosa, violeta y rojo.</li>
+  <li>En Japón, el crisantemo es un símbolo tradicional de longevidad y felicidad.</li>
+  <li>Es una de las flores ornamentales más cultivadas y apreciadas en todo el mundo.</li>
+  <li>Muchas variedades florecen cuando los días comienzan a acortarse, llenando de color los jardines en otoño.</li>
+</ul>
+
+<h2>Una flor con historia</h2>
+
+<p>
+El crisantemo tiene una larga tradición en las culturas
+asiáticas, especialmente en China y Japón. Durante siglos
+ha sido cultivado y admirado por su belleza y resistencia.
+</p>
+
+<p>
+Con el paso del tiempo se extendió por Europa y otros
+lugares del mundo, convirtiéndose en una de las grandes
+protagonistas de jardines, arreglos florales y celebraciones.
+</p>
+
+<div class="significado">
+  <h2>El lenguaje del crisantemo</h2>
+
+  <p>
+  El crisantemo se relaciona con la alegría, la
+  longevidad, la serenidad y la renovación.
+  En distintas culturas representa la belleza
+  de la vida y la capacidad de florecer en cada etapa.
+  </p>
+
+  <div class="decoracion">❀ ✧ ❀</div>
+
+  <p>
+  Una flor que nos recuerda que la belleza
+  puede encontrarse en cada pétalo.
+  </p>
 </div>
 
-<div class="dato">
-<strong>Origen</strong>
-Asia, especialmente China
+<h2>El crisantemo y el mundo de las joyas</h2>
+
+<div class="joya">
+  <h2>Una flor convertida en inspiración</h2>
+
+  <p>
+  La abundancia de sus pétalos, su armonía y sus
+  delicadas formas hacen del crisantemo una fuente
+  extraordinaria de inspiración artística.
+  </p>
+
+  <div class="decoracion">✧ ❀ ✧</div>
+
+  <p>
+  Aquí descubriremos la creación de Joana's Art
+  inspirada en esta flor.
+  </p>
+
+  <p>
+  <em>
+  La fotografía de la joya y su historia
+  se incorporarán a esta ficha.
+  </em>
+  </p>
 </div>
-
-<div class="dato">
-<strong>Floración</strong>
-Principalmente en otoño, según la variedad
-</div>
-
-</div>
-
-<h2>Una flor de mil formas</h2>
-
-<p>
-Sus pétalos pueden disponerse en delicadas capas, formar pompones
-o desplegarse como pequeñas estrellas. Podemos encontrar crisantemos
-blancos, amarillos, rosas, violetas, rojos y de muchos otros tonos.
-</p>
-
-<p>
-Cada variedad tiene una personalidad diferente, pero todas comparten
-una belleza abundante y muy especial.
-</p>
-
-<h2>Cuidados y cultivo</h2>
-
-<p>
-<strong>Luz:</strong> necesita buena iluminación y agradece el sol suave.
-</p>
-
-<p>
-<strong>Riego:</strong> regular, manteniendo la tierra ligeramente húmeda,
-sin encharcarla.
-</p>
-
-<p>
-<strong>Suelo:</strong> fértil, aireado y con buen drenaje.
-</p>
-
-<p>
-<strong>Floración:</strong> muchas variedades florecen cuando los días
-se acortan y llega el otoño.
-</p>
-
-<h2>Su lugar en el Jardín de Joyas</h2>
-
-<p>
-El crisantemo representa la belleza que se multiplica en cada pétalo.
-Su riqueza de formas y colores nos inspira a crear joyas únicas,
-donde la naturaleza se convierte en arte.
-</p>
 
 <div class="qr">
-<div id="qrcode" aria-label="Código QR de esta ficha"></div>
-<p>Escanea el código para volver a visitar esta ficha botánica.</p>
+  <div id="qrcode" aria-label="Código QR de esta ficha"></div>
+  <p>Escanea el código para volver a visitar esta ficha botánica.</p>
 </div>
 
 <div class="centrado">
-<a class="volver" href="../jard%C3%ADn.html">
-Volver al Jardín de Joyas
-</a>
+  <a class="volver" href="../jard%C3%ADn.html">
+    Volver al Jardín de Joyas
+  </a>
 </div>
 
 </article>
 </main>
 
 <footer>
-Joana's Art · Jardín de Joyas
+  Joana's Art · Jardín de Joyas
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
